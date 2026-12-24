@@ -1,0 +1,71 @@
+{
+  "protocol_id": "circuit-main",
+  "description": "Circuit-level memory simulations of Extended Data Fig. 2 (Methods, 'Circuit construction and simulation'). X- and Z-basis memory experiments with r = d rounds of syndrome extraction, frozen smt_global CNOT schedules (seven layers per round), uniform circuit-level depolarizing noise without idle errors, each basis decoded on its memory-basis detectors only with BP-LSD-0 (min-sum, scaling 0.625, parallel schedule, 100 iterations). p = 0.003-0.007; each task stops at 500,000 trials or 500 failures.",
+  "rounds": "distance",
+  "expected_code_distances": {
+    "node-538291e3fec9_t7": 18,
+    "node-def082ab1f55_t6": 18,
+    "node-d75cf070e752_t1": 16,
+    "gt_340": 18,
+    "bb_288": 18
+  },
+  "required_package_versions": {
+    "ldpc": "2.3.7",
+    "stim": "1.15.0",
+    "sinter": "1.15.0"
+  },
+  "p_values": [
+    0.003,
+    0.004,
+    0.005,
+    0.006,
+    0.007
+  ],
+  "schedules": [
+    "smt_global"
+  ],
+  "noise_model": "huang_uniform_circuit_depolarizing_no_idle",
+  "smt_schedule": {
+    "require_cached": true,
+    "seed": 20260805,
+    "workers": 16,
+    "max_seconds_per_step": 1800.0
+  },
+  "decoder": {
+    "detectors": "memory_basis",
+    "primary": "bp_lsd",
+    "cross_check_enabled": false,
+    "max_iter": 100,
+    "bp_method": "ms",
+    "ms_scaling_factor": 0.625,
+    "schedule": "parallel",
+    "omp_thread_count": 1,
+    "lsd_order": 0
+  },
+  "monte_carlo": {
+    "backend": "persistent_cpu",
+    "num_workers": 94,
+    "max_shots": 500000,
+    "max_errors": 500,
+    "max_batch_size": 512,
+    "start_batch_size": 4,
+    "seed": 20260805,
+    "start_method": "spawn",
+    "validate_corrections": true,
+    "confidence_level": 0.95
+  },
+  "distance_screen": {
+    "p": 0.001,
+    "rounds": 2,
+    "max_exact_weight": 2,
+    "random_weight3_trials": 1000000,
+    "graphlike": true
+  },
+  "schedule_search": {
+    "seed": 20260805,
+    "candidates": 10000
+  },
+  "code_capacity": {
+    "enabled": false
+  }
+}

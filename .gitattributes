@@ -1,0 +1,3 @@
+# Keep LF on every platform: the frozen comparison configs are checked by SHA-256.
+* text=auto eol=lf
+*.npz binary

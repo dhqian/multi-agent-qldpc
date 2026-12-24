@@ -1,0 +1,92 @@
+# Fixed evaluation protocol of the search evaluator (qec_score.score_css_code).
+# All candidate codes in one search share these values, so that scores are comparable.
+# The search score of a representative is (k/n) d^2 with d the QDistEvol upper bound
+# ([distance]), capped at d = 1.3 sqrt(n) in bp_search/score_policy.py (Methods,
+# Q_proxy); [ldpc_constraint] sets the overall-weight limit. The Monte Carlo decoding
+# gain is disabled in the scorer (G = 1), so [protocol], [noise] and [decoder] are kept
+# only for the schema; their defaults follow the SCE paper (arXiv:2606.24808).
+
+[protocol]
+P    = [0.05, 0.06, 0.07]   # physical (depolarizing) error rates
+N    = 2000                 # Monte-Carlo shots per p
+seed = 42
+
+[noise]
+# code-capacity depolarizing: per qubit I/X/Y/Z = 1-p, p/3, p/3, p/3.
+# X and Z sectors decoded independently; BP prior per qubit = bp_prior_factor * p.
+bp_prior_factor = 0.6666666666666666   # = 2/3
+
+[decoder]
+# BP+OSD decoder for the Monte-Carlo decoding gain G (ldpc package).
+# BP+OSD = Belief Propagation (fast iterative guess from the syndrome) + Ordered
+# Statistics Decoding (OSD, a post-processing step that ALWAYS returns a
+# syndrome-consistent correction when BP alone fails to converge). On quantum
+# LDPC codes BP frequently stalls (short cycles + degeneracy), so OSD is the
+# fallback that makes the decoder reliable. The two together are the standard
+# qLDPC decoder. SCE (2606.24808) and IBM (2606.02418) pick different settings.
+#
+# bp_method: BP message-update rule.
+#   "minimum_sum" (min-sum; SCE setting) or "product_sum" (sum-product; IBM).
+bp_method      = "minimum_sum"
+# bp_schedule: "parallel" (flooding: update all messages each iteration) or "serial".
+bp_schedule    = "parallel"
+# ms_scaling_factor: normalization factor for min-sum (1.0 = plain min-sum).
+ms_scaling_factor = 1.0
+# mc_bp_max_iter: max BP iterations before OSD takes over.
+#   SCE search = 2000 (verification 5000); IBM code-capacity sims used only 20.
+mc_bp_max_iter = 2000
+# mc_osd_method: OSD post-processing variant.
+#   "osd_cs" = combination sweep (recommended), "osd_0" = order-0 only (fastest),
+#   "osd_e" = exhaustive (enumerate 2^order flips, slowest).
+mc_osd_method  = "osd_cs"
+# mc_osd_order: how hard OSD searches for a low-weight correction. Higher =
+#   stronger but slower. order-0 builds just 1 candidate from the most-reliable
+#   bits; order-lambda (combination sweep) additionally tests flip combinations
+#   among the lambda least-reliable qubits, keeping the lowest-weight solution.
+#   SCE search = 1 (verification 4); IBM code-capacity sims used 7.
+mc_osd_order   = 1
+
+[distance]
+# Distance d = QDistEvol upper bound (codeDistance package, a REQUIRED dependency).
+# Accuracy is set by genCount, NOT iterCount: at fixed iterCount, more generations
+# find the true low-weight logicals. Exact distances are certified after the search
+# with the MILP tools in dist_tool/.
+cd_qdistevol_iters     = 10000   # Ordinary search budget for every scored representative.
+                                 # Rows above 1.3*sqrt(n) are rerun once at 100000 trials
+                                 # (configs/*.toml, [skills]) and retain the tighter upper bound.
+cd_qdistevol_gencount  = 1000    # QDistEvol generations; 1000 >> the codeDistance
+                                 # default 100 -> far more accurate at the same
+                                 # iterCount
+
+[novelty]
+# NOTE: these settings apply to the standalone qec_score scoring API only.
+# SearchRun does not compute WL novelty: every scored candidate goes directly
+# through exact BLISS dedup, with gamma=1 for new and gamma=0 for duplicate.
+# Tanner-graph novelty factor gamma (SCE Supplemental Material S5).
+# gamma multiplies the raw score to penalize codes structurally close to the
+# archive: gamma~1 = structurally novel, gamma~0 = near-duplicate, gamma=0 =
+# exact fingerprint duplicate. ONLY active when an archive of reference codes is
+# supplied to the scorer; with no archive gamma is fixed to 1.
+# Mechanism: sample M qubit nodes (fixed per block length n), BFS to radius
+# r_max in the H_X/H_Z Tanner graphs, hash each layer's (degree histogram,
+# growth, revisits) to one discrete token (Weisfeiler-Lehman style), normalize
+# to phi_X/phi_Z; structural distance rho = 1/2 L1(phi_X)+1/2 L1(phi_Z);
+# eps = nearest same-n archive distance; gamma = 1 - exp(-eps/tau).
+# The WL fingerprint is coarse on regular (quasi-cyclic) codes and frequently
+# reports eps=0 for DIFFERENT codes (false duplicate). novelty_bliss_dedup confirms
+# any eps~0 with an EXACT BLISS Tanner-graph isomorphism test before setting gamma=0;
+# a WL collision that BLISS says is distinct is NOT penalised as a duplicate.
+novelty_M           = 128        # sampled qubit nodes per fingerprint
+novelty_r_max       = 3          # BFS radius in the Tanner graph
+novelty_tau         = 0.01       # gamma = 1 - exp(-eps/tau)  (SCE eq. S6)
+novelty_seed        = 0          # fixed sampling seed (shared across same n)
+novelty_delta_mode  = "fixed"    # "fixed" (tau) or "median" (archive-adaptive)
+novelty_bliss_dedup = true       # exact BLISS check before gamma=0 (needs python-igraph)
+
+[ldpc_constraint]
+max_overall_weight = 10 # THE single overall-weight cap (0 = disabled):
+                        # max(max row weight,
+                        #     max_j[colsum(H_X)_j + colsum(H_Z)_j]).
+                        # X/Z degrees on the same qubit add. One knob.
+                        # Weight classes 6..10 are the parent classes of the
+                        # search ([scheduler] auto_parent_weights in configs/*.toml).

@@ -1,0 +1,8694 @@
+{
+  "available": true,
+  "code_id": "bb_288",
+  "depth": 7,
+  "depth_lower_bound": 6,
+  "generic_depth_fallback": 12,
+  "matrix_hash": "0b1f40860a3b1dab45b3db9a2a263c9d308268a229faf1b3398bfbb57f505972",
+  "proven_depth_optimal": false,
+  "selection_rule": "single deterministic-parameter CP-SAT solve; first satisfiable depth wins; no LER-based circuit selection",
+  "solver": {
+    "engine": "ortools-cpsat",
+    "max_memory_in_mb": 200000,
+    "max_seconds_per_step": 3600.0,
+    "ortools_version": "9.11.4210",
+    "seed": 20260805,
+    "workers": 80
+  },
+  "trace": [
+    {
+      "status": "OPTIMAL",
+      "tmax": 7,
+      "wall_seconds": 1178.97
+    }
+  ],
+  "winner_schedule": {
+    "cnot_count": 1728,
+    "depth": 7,
+    "layers": [
+      [
+        {
+          "check": 0,
+          "data": 2,
+          "sector": "X"
+        },
+        {
+          "check": 1,
+          "data": 157,
+          "sector": "X"
+        },
+        {
+          "check": 2,
+          "data": 38,
+          "sector": "X"
+        },
+        {
+          "check": 3,
+          "data": 10,
+          "sector": "X"
+        },
+        {
+          "check": 4,
+          "data": 6,
+          "sector": "X"
+        },
+        {
+          "check": 5,
+          "data": 41,
+          "sector": "X"
+        },
+        {
+          "check": 6,
+          "data": 8,
+          "sector": "X"
+        },
+        {
+          "check": 7,
+          "data": 175,
+          "sector": "X"
+        },
+        {
+          "check": 8,
+          "data": 44,
+          "sector": "X"
+        },
+        {
+          "check": 9,
+          "data": 165,
+          "sector": "X"
+        },
+        {
+          "check": 11,
+          "data": 47,
+          "sector": "X"
+        },
+        {
+          "check": 12,
+          "data": 19,
+          "sector": "X"
+        },
+        {
+          "check": 13,
+          "data": 169,
+          "sector": "X"
+        },
+        {
+          "check": 16,
+          "data": 52,
+          "sector": "X"
+        },
+        {
+          "check": 17,
+          "data": 53,
+          "sector": "X"
+        },
+        {
+          "check": 19,
+          "data": 21,
+          "sector": "X"
+        },
+        {
+          "check": 20,
+          "data": 15,
+          "sector": "X"
+        },
+        {
+          "check": 21,
+          "data": 16,
+          "sector": "X"
+        },
+        {
+          "check": 22,
+          "data": 12,
+          "sector": "X"
+        },
+        {
+          "check": 23,
+          "data": 59,
+          "sector": "X"
+        },
+        {
+          "check": 24,
+          "data": 180,
+          "sector": "X"
+        },
+        {
+          "check": 25,
+          "data": 172,
+          "sector": "X"
+        },
+        {
+          "check": 26,
+          "data": 182,
+          "sector": "X"
+        },
+        {
+          "check": 27,
+          "data": 195,
+          "sector": "X"
+        },
+        {
+          "check": 28,
+          "data": 30,
+          "sector": "X"
+        },
+        {
+          "check": 30,
+          "data": 25,
+          "sector": "X"
+        },
+        {
+          "check": 31,
+          "data": 33,
+          "sector": "X"
+        },
+        {
+          "check": 32,
+          "data": 68,
+          "sector": "X"
+        },
+        {
+          "check": 33,
+          "data": 28,
+          "sector": "X"
+        },
+        {
+          "check": 34,
+          "data": 202,
+          "sector": "X"
+        },
+        {
+          "check": 35,
+          "data": 191,
+          "sector": "X"
+        },
+        {
+          "check": 36,
+          "data": 43,
+          "sector": "X"
+        },
+        {
+          "check": 37,
+          "data": 73,
+          "sector": "X"
+        },
+        {
+          "check": 38,
+          "data": 74,
+          "sector": "X"
+        },
+        {
+          "check": 39,
+          "data": 207,
+          "sector": "X"
+        },
+        {
+          "check": 40,
+          "data": 42,
+          "sector": "X"
+        },
+        {
+          "check": 42,
+          "data": 198,
+          "sector": "X"
+        },
+        {
+          "check": 43,
+          "data": 45,
+          "sector": "X"
+        },
+        {
+          "check": 44,
+          "data": 212,
+          "sector": "X"
+        },
+        {
+          "check": 45,
+          "data": 40,
+          "sector": "X"
+        },
+        {
+          "check": 46,
+          "data": 36,
+          "sector": "X"
+        },
+        {
+          "check": 47,
+          "data": 83,
+          "sector": "X"
+        },
+        {
+          "check": 48,
+          "data": 216,
+          "sector": "X"
+        },
+        {
+          "check": 49,
+          "data": 217,
+          "sector": "X"
+        },
+        {
+          "check": 51,
+          "data": 219,
+          "sector": "X"
+        },
+        {
+          "check": 52,
+          "data": 220,
+          "sector": "X"
+        },
+        {
+          "check": 53,
+          "data": 200,
+          "sector": "X"
+        },
+        {
+          "check": 54,
+          "data": 49,
+          "sector": "X"
+        },
+        {
+          "check": 55,
+          "data": 211,
+          "sector": "X"
+        },
+        {
+          "check": 56,
+          "data": 92,
+          "sector": "X"
+        },
+        {
+          "check": 58,
+          "data": 94,
+          "sector": "X"
+        },
+        {
+          "check": 59,
+          "data": 95,
+          "sector": "X"
+        },
+        {
+          "check": 60,
+          "data": 67,
+          "sector": "X"
+        },
+        {
+          "check": 62,
+          "data": 69,
+          "sector": "X"
+        },
+        {
+          "check": 63,
+          "data": 65,
+          "sector": "X"
+        },
+        {
+          "check": 64,
+          "data": 66,
+          "sector": "X"
+        },
+        {
+          "check": 66,
+          "data": 61,
+          "sector": "X"
+        },
+        {
+          "check": 67,
+          "data": 223,
+          "sector": "X"
+        },
+        {
+          "check": 68,
+          "data": 104,
+          "sector": "X"
+        },
+        {
+          "check": 69,
+          "data": 64,
+          "sector": "X"
+        },
+        {
+          "check": 70,
+          "data": 238,
+          "sector": "X"
+        },
+        {
+          "check": 71,
+          "data": 107,
+          "sector": "X"
+        },
+        {
+          "check": 72,
+          "data": 79,
+          "sector": "X"
+        },
+        {
+          "check": 73,
+          "data": 75,
+          "sector": "X"
+        },
+        {
+          "check": 74,
+          "data": 221,
+          "sector": "X"
+        },
+        {
+          "check": 75,
+          "data": 231,
+          "sector": "X"
+        },
+        {
+          "check": 76,
+          "data": 78,
+          "sector": "X"
+        },
+        {
+          "check": 77,
+          "data": 72,
+          "sector": "X"
+        },
+        {
+          "check": 79,
+          "data": 81,
+          "sector": "X"
+        },
+        {
+          "check": 80,
+          "data": 116,
+          "sector": "X"
+        },
+        {
+          "check": 81,
+          "data": 76,
+          "sector": "X"
+        },
+        {
+          "check": 83,
+          "data": 239,
+          "sector": "X"
+        },
+        {
+          "check": 84,
+          "data": 91,
+          "sector": "X"
+        },
+        {
+          "check": 85,
+          "data": 253,
+          "sector": "X"
+        },
+        {
+          "check": 86,
+          "data": 122,
+          "sector": "X"
+        },
+        {
+          "check": 87,
+          "data": 243,
+          "sector": "X"
+        },
+        {
+          "check": 88,
+          "data": 235,
+          "sector": "X"
+        },
+        {
+          "check": 89,
+          "data": 125,
+          "sector": "X"
+        },
+        {
+          "check": 90,
+          "data": 258,
+          "sector": "X"
+        },
+        {
+          "check": 93,
+          "data": 228,
+          "sector": "X"
+        },
+        {
+          "check": 94,
+          "data": 250,
+          "sector": "X"
+        },
+        {
+          "check": 95,
+          "data": 90,
+          "sector": "X"
+        },
+        {
+          "check": 96,
+          "data": 103,
+          "sector": "X"
+        },
+        {
+          "check": 97,
+          "data": 133,
+          "sector": "X"
+        },
+        {
+          "check": 98,
+          "data": 105,
+          "sector": "X"
+        },
+        {
+          "check": 99,
+          "data": 106,
+          "sector": "X"
+        },
+        {
+          "check": 100,
+          "data": 102,
+          "sector": "X"
+        },
+        {
+          "check": 101,
+          "data": 257,
+          "sector": "X"
+        },
+        {
+          "check": 102,
+          "data": 97,
+          "sector": "X"
+        },
+        {
+          "check": 103,
+          "data": 259,
+          "sector": "X"
+        },
+        {
+          "check": 104,
+          "data": 99,
+          "sector": "X"
+        },
+        {
+          "check": 105,
+          "data": 273,
+          "sector": "X"
+        },
+        {
+          "check": 106,
+          "data": 262,
+          "sector": "X"
+        },
+        {
+          "check": 107,
+          "data": 143,
+          "sector": "X"
+        },
+        {
+          "check": 108,
+          "data": 110,
+          "sector": "X"
+        },
+        {
+          "check": 109,
+          "data": 277,
+          "sector": "X"
+        },
+        {
+          "check": 110,
+          "data": 278,
+          "sector": "X"
+        },
+        {
+          "check": 111,
+          "data": 279,
+          "sector": "X"
+        },
+        {
+          "check": 112,
+          "data": 114,
+          "sector": "X"
+        },
+        {
+          "check": 113,
+          "data": 5,
+          "sector": "X"
+        },
+        {
+          "check": 114,
+          "data": 109,
+          "sector": "X"
+        },
+        {
+          "check": 116,
+          "data": 111,
+          "sector": "X"
+        },
+        {
+          "check": 117,
+          "data": 285,
+          "sector": "X"
+        },
+        {
+          "check": 118,
+          "data": 108,
+          "sector": "X"
+        },
+        {
+          "check": 120,
+          "data": 127,
+          "sector": "X"
+        },
+        {
+          "check": 121,
+          "data": 123,
+          "sector": "X"
+        },
+        {
+          "check": 122,
+          "data": 269,
+          "sector": "X"
+        },
+        {
+          "check": 123,
+          "data": 130,
+          "sector": "X"
+        },
+        {
+          "check": 124,
+          "data": 280,
+          "sector": "X"
+        },
+        {
+          "check": 125,
+          "data": 281,
+          "sector": "X"
+        },
+        {
+          "check": 127,
+          "data": 129,
+          "sector": "X"
+        },
+        {
+          "check": 128,
+          "data": 20,
+          "sector": "X"
+        },
+        {
+          "check": 129,
+          "data": 131,
+          "sector": "X"
+        },
+        {
+          "check": 131,
+          "data": 23,
+          "sector": "X"
+        },
+        {
+          "check": 132,
+          "data": 156,
+          "sector": "X"
+        },
+        {
+          "check": 133,
+          "data": 135,
+          "sector": "X"
+        },
+        {
+          "check": 134,
+          "data": 158,
+          "sector": "X"
+        },
+        {
+          "check": 135,
+          "data": 142,
+          "sector": "X"
+        },
+        {
+          "check": 136,
+          "data": 148,
+          "sector": "X"
+        },
+        {
+          "check": 138,
+          "data": 150,
+          "sector": "X"
+        },
+        {
+          "check": 139,
+          "data": 141,
+          "sector": "X"
+        },
+        {
+          "check": 140,
+          "data": 152,
+          "sector": "X"
+        },
+        {
+          "check": 141,
+          "data": 153,
+          "sector": "X"
+        },
+        {
+          "check": 142,
+          "data": 34,
+          "sector": "X"
+        },
+        {
+          "check": 143,
+          "data": 167,
+          "sector": "X"
+        },
+        {
+          "check": 0,
+          "data": 9,
+          "sector": "Z"
+        },
+        {
+          "check": 1,
+          "data": 155,
+          "sector": "Z"
+        },
+        {
+          "check": 2,
+          "data": 151,
+          "sector": "Z"
+        },
+        {
+          "check": 3,
+          "data": 255,
+          "sector": "Z"
+        },
+        {
+          "check": 4,
+          "data": 124,
+          "sector": "Z"
+        },
+        {
+          "check": 5,
+          "data": 154,
+          "sector": "Z"
+        },
+        {
+          "check": 6,
+          "data": 3,
+          "sector": "Z"
+        },
+        {
+          "check": 7,
+          "data": 149,
+          "sector": "Z"
+        },
+        {
+          "check": 8,
+          "data": 145,
+          "sector": "Z"
+        },
+        {
+          "check": 9,
+          "data": 261,
+          "sector": "Z"
+        },
+        {
+          "check": 10,
+          "data": 7,
+          "sector": "Z"
+        },
+        {
+          "check": 12,
+          "data": 264,
+          "sector": "Z"
+        },
+        {
+          "check": 13,
+          "data": 22,
+          "sector": "Z"
+        },
+        {
+          "check": 14,
+          "data": 163,
+          "sector": "Z"
+        },
+        {
+          "check": 15,
+          "data": 267,
+          "sector": "Z"
+        },
+        {
+          "check": 16,
+          "data": 13,
+          "sector": "Z"
+        },
+        {
+          "check": 17,
+          "data": 166,
+          "sector": "Z"
+        },
+        {
+          "check": 18,
+          "data": 270,
+          "sector": "Z"
+        },
+        {
+          "check": 19,
+          "data": 161,
+          "sector": "Z"
+        },
+        {
+          "check": 20,
+          "data": 17,
+          "sector": "Z"
+        },
+        {
+          "check": 21,
+          "data": 18,
+          "sector": "Z"
+        },
+        {
+          "check": 22,
+          "data": 164,
+          "sector": "Z"
+        },
+        {
+          "check": 23,
+          "data": 160,
+          "sector": "Z"
+        },
+        {
+          "check": 24,
+          "data": 276,
+          "sector": "Z"
+        },
+        {
+          "check": 25,
+          "data": 179,
+          "sector": "Z"
+        },
+        {
+          "check": 26,
+          "data": 35,
+          "sector": "Z"
+        },
+        {
+          "check": 27,
+          "data": 24,
+          "sector": "Z"
+        },
+        {
+          "check": 28,
+          "data": 170,
+          "sector": "Z"
+        },
+        {
+          "check": 29,
+          "data": 171,
+          "sector": "Z"
+        },
+        {
+          "check": 30,
+          "data": 282,
+          "sector": "Z"
+        },
+        {
+          "check": 31,
+          "data": 173,
+          "sector": "Z"
+        },
+        {
+          "check": 32,
+          "data": 29,
+          "sector": "Z"
+        },
+        {
+          "check": 34,
+          "data": 176,
+          "sector": "Z"
+        },
+        {
+          "check": 35,
+          "data": 11,
+          "sector": "Z"
+        },
+        {
+          "check": 36,
+          "data": 144,
+          "sector": "Z"
+        },
+        {
+          "check": 37,
+          "data": 46,
+          "sector": "Z"
+        },
+        {
+          "check": 38,
+          "data": 187,
+          "sector": "Z"
+        },
+        {
+          "check": 39,
+          "data": 147,
+          "sector": "Z"
+        },
+        {
+          "check": 40,
+          "data": 37,
+          "sector": "Z"
+        },
+        {
+          "check": 41,
+          "data": 190,
+          "sector": "Z"
+        },
+        {
+          "check": 42,
+          "data": 39,
+          "sector": "Z"
+        },
+        {
+          "check": 44,
+          "data": 181,
+          "sector": "Z"
+        },
+        {
+          "check": 46,
+          "data": 188,
+          "sector": "Z"
+        },
+        {
+          "check": 47,
+          "data": 184,
+          "sector": "Z"
+        },
+        {
+          "check": 48,
+          "data": 57,
+          "sector": "Z"
+        },
+        {
+          "check": 49,
+          "data": 203,
+          "sector": "Z"
+        },
+        {
+          "check": 50,
+          "data": 199,
+          "sector": "Z"
+        },
+        {
+          "check": 51,
+          "data": 27,
+          "sector": "Z"
+        },
+        {
+          "check": 52,
+          "data": 194,
+          "sector": "Z"
+        },
+        {
+          "check": 53,
+          "data": 50,
+          "sector": "Z"
+        },
+        {
+          "check": 54,
+          "data": 162,
+          "sector": "Z"
+        },
+        {
+          "check": 55,
+          "data": 197,
+          "sector": "Z"
+        },
+        {
+          "check": 56,
+          "data": 193,
+          "sector": "Z"
+        },
+        {
+          "check": 57,
+          "data": 54,
+          "sector": "Z"
+        },
+        {
+          "check": 59,
+          "data": 196,
+          "sector": "Z"
+        },
+        {
+          "check": 60,
+          "data": 168,
+          "sector": "Z"
+        },
+        {
+          "check": 61,
+          "data": 215,
+          "sector": "Z"
+        },
+        {
+          "check": 62,
+          "data": 71,
+          "sector": "Z"
+        },
+        {
+          "check": 63,
+          "data": 60,
+          "sector": "Z"
+        },
+        {
+          "check": 64,
+          "data": 206,
+          "sector": "Z"
+        },
+        {
+          "check": 65,
+          "data": 214,
+          "sector": "Z"
+        },
+        {
+          "check": 66,
+          "data": 63,
+          "sector": "Z"
+        },
+        {
+          "check": 67,
+          "data": 209,
+          "sector": "Z"
+        },
+        {
+          "check": 68,
+          "data": 205,
+          "sector": "Z"
+        },
+        {
+          "check": 69,
+          "data": 177,
+          "sector": "Z"
+        },
+        {
+          "check": 70,
+          "data": 58,
+          "sector": "Z"
+        },
+        {
+          "check": 71,
+          "data": 208,
+          "sector": "Z"
+        },
+        {
+          "check": 73,
+          "data": 82,
+          "sector": "Z"
+        },
+        {
+          "check": 76,
+          "data": 218,
+          "sector": "Z"
+        },
+        {
+          "check": 77,
+          "data": 226,
+          "sector": "Z"
+        },
+        {
+          "check": 78,
+          "data": 186,
+          "sector": "Z"
+        },
+        {
+          "check": 80,
+          "data": 77,
+          "sector": "Z"
+        },
+        {
+          "check": 81,
+          "data": 189,
+          "sector": "Z"
+        },
+        {
+          "check": 82,
+          "data": 224,
+          "sector": "Z"
+        },
+        {
+          "check": 83,
+          "data": 80,
+          "sector": "Z"
+        },
+        {
+          "check": 84,
+          "data": 93,
+          "sector": "Z"
+        },
+        {
+          "check": 86,
+          "data": 62,
+          "sector": "Z"
+        },
+        {
+          "check": 88,
+          "data": 230,
+          "sector": "Z"
+        },
+        {
+          "check": 89,
+          "data": 86,
+          "sector": "Z"
+        },
+        {
+          "check": 90,
+          "data": 87,
+          "sector": "Z"
+        },
+        {
+          "check": 91,
+          "data": 233,
+          "sector": "Z"
+        },
+        {
+          "check": 92,
+          "data": 229,
+          "sector": "Z"
+        },
+        {
+          "check": 93,
+          "data": 201,
+          "sector": "Z"
+        },
+        {
+          "check": 94,
+          "data": 236,
+          "sector": "Z"
+        },
+        {
+          "check": 95,
+          "data": 237,
+          "sector": "Z"
+        },
+        {
+          "check": 96,
+          "data": 204,
+          "sector": "Z"
+        },
+        {
+          "check": 97,
+          "data": 251,
+          "sector": "Z"
+        },
+        {
+          "check": 98,
+          "data": 247,
+          "sector": "Z"
+        },
+        {
+          "check": 99,
+          "data": 96,
+          "sector": "Z"
+        },
+        {
+          "check": 100,
+          "data": 242,
+          "sector": "Z"
+        },
+        {
+          "check": 101,
+          "data": 98,
+          "sector": "Z"
+        },
+        {
+          "check": 102,
+          "data": 210,
+          "sector": "Z"
+        },
+        {
+          "check": 103,
+          "data": 100,
+          "sector": "Z"
+        },
+        {
+          "check": 104,
+          "data": 101,
+          "sector": "Z"
+        },
+        {
+          "check": 105,
+          "data": 213,
+          "sector": "Z"
+        },
+        {
+          "check": 106,
+          "data": 248,
+          "sector": "Z"
+        },
+        {
+          "check": 107,
+          "data": 244,
+          "sector": "Z"
+        },
+        {
+          "check": 108,
+          "data": 117,
+          "sector": "Z"
+        },
+        {
+          "check": 109,
+          "data": 263,
+          "sector": "Z"
+        },
+        {
+          "check": 110,
+          "data": 119,
+          "sector": "Z"
+        },
+        {
+          "check": 112,
+          "data": 254,
+          "sector": "Z"
+        },
+        {
+          "check": 113,
+          "data": 89,
+          "sector": "Z"
+        },
+        {
+          "check": 114,
+          "data": 222,
+          "sector": "Z"
+        },
+        {
+          "check": 115,
+          "data": 112,
+          "sector": "Z"
+        },
+        {
+          "check": 117,
+          "data": 225,
+          "sector": "Z"
+        },
+        {
+          "check": 118,
+          "data": 260,
+          "sector": "Z"
+        },
+        {
+          "check": 119,
+          "data": 256,
+          "sector": "Z"
+        },
+        {
+          "check": 121,
+          "data": 275,
+          "sector": "Z"
+        },
+        {
+          "check": 122,
+          "data": 271,
+          "sector": "Z"
+        },
+        {
+          "check": 123,
+          "data": 120,
+          "sector": "Z"
+        },
+        {
+          "check": 124,
+          "data": 121,
+          "sector": "Z"
+        },
+        {
+          "check": 125,
+          "data": 274,
+          "sector": "Z"
+        },
+        {
+          "check": 127,
+          "data": 115,
+          "sector": "Z"
+        },
+        {
+          "check": 128,
+          "data": 265,
+          "sector": "Z"
+        },
+        {
+          "check": 129,
+          "data": 126,
+          "sector": "Z"
+        },
+        {
+          "check": 130,
+          "data": 272,
+          "sector": "Z"
+        },
+        {
+          "check": 131,
+          "data": 128,
+          "sector": "Z"
+        },
+        {
+          "check": 132,
+          "data": 240,
+          "sector": "Z"
+        },
+        {
+          "check": 133,
+          "data": 287,
+          "sector": "Z"
+        },
+        {
+          "check": 135,
+          "data": 132,
+          "sector": "Z"
+        },
+        {
+          "check": 137,
+          "data": 286,
+          "sector": "Z"
+        },
+        {
+          "check": 138,
+          "data": 246,
+          "sector": "Z"
+        },
+        {
+          "check": 139,
+          "data": 136,
+          "sector": "Z"
+        },
+        {
+          "check": 140,
+          "data": 137,
+          "sector": "Z"
+        },
+        {
+          "check": 141,
+          "data": 249,
+          "sector": "Z"
+        },
+        {
+          "check": 142,
+          "data": 139,
+          "sector": "Z"
+        },
+        {
+          "check": 143,
+          "data": 140,
+          "sector": "Z"
+        }
+      ],
+      [
+        {
+          "check": 0,
+          "data": 7,
+          "sector": "X"
+        },
+        {
+          "check": 1,
+          "data": 3,
+          "sector": "X"
+        },
+        {
+          "check": 3,
+          "data": 171,
+          "sector": "X"
+        },
+        {
+          "check": 4,
+          "data": 40,
+          "sector": "X"
+        },
+        {
+          "check": 5,
+          "data": 161,
+          "sector": "X"
+        },
+        {
+          "check": 6,
+          "data": 162,
+          "sector": "X"
+        },
+        {
+          "check": 8,
+          "data": 176,
+          "sector": "X"
+        },
+        {
+          "check": 10,
+          "data": 178,
+          "sector": "X"
+        },
+        {
+          "check": 11,
+          "data": 146,
+          "sector": "X"
+        },
+        {
+          "check": 13,
+          "data": 15,
+          "sector": "X"
+        },
+        {
+          "check": 14,
+          "data": 170,
+          "sector": "X"
+        },
+        {
+          "check": 15,
+          "data": 22,
+          "sector": "X"
+        },
+        {
+          "check": 16,
+          "data": 18,
+          "sector": "X"
+        },
+        {
+          "check": 17,
+          "data": 173,
+          "sector": "X"
+        },
+        {
+          "check": 18,
+          "data": 174,
+          "sector": "X"
+        },
+        {
+          "check": 19,
+          "data": 166,
+          "sector": "X"
+        },
+        {
+          "check": 20,
+          "data": 56,
+          "sector": "X"
+        },
+        {
+          "check": 21,
+          "data": 189,
+          "sector": "X"
+        },
+        {
+          "check": 22,
+          "data": 190,
+          "sector": "X"
+        },
+        {
+          "check": 24,
+          "data": 31,
+          "sector": "X"
+        },
+        {
+          "check": 25,
+          "data": 27,
+          "sector": "X"
+        },
+        {
+          "check": 28,
+          "data": 184,
+          "sector": "X"
+        },
+        {
+          "check": 29,
+          "data": 65,
+          "sector": "X"
+        },
+        {
+          "check": 30,
+          "data": 186,
+          "sector": "X"
+        },
+        {
+          "check": 31,
+          "data": 187,
+          "sector": "X"
+        },
+        {
+          "check": 32,
+          "data": 188,
+          "sector": "X"
+        },
+        {
+          "check": 34,
+          "data": 24,
+          "sector": "X"
+        },
+        {
+          "check": 35,
+          "data": 71,
+          "sector": "X"
+        },
+        {
+          "check": 36,
+          "data": 204,
+          "sector": "X"
+        },
+        {
+          "check": 37,
+          "data": 39,
+          "sector": "X"
+        },
+        {
+          "check": 38,
+          "data": 194,
+          "sector": "X"
+        },
+        {
+          "check": 39,
+          "data": 46,
+          "sector": "X"
+        },
+        {
+          "check": 40,
+          "data": 208,
+          "sector": "X"
+        },
+        {
+          "check": 41,
+          "data": 197,
+          "sector": "X"
+        },
+        {
+          "check": 42,
+          "data": 37,
+          "sector": "X"
+        },
+        {
+          "check": 44,
+          "data": 80,
+          "sector": "X"
+        },
+        {
+          "check": 46,
+          "data": 214,
+          "sector": "X"
+        },
+        {
+          "check": 47,
+          "data": 203,
+          "sector": "X"
+        },
+        {
+          "check": 48,
+          "data": 55,
+          "sector": "X"
+        },
+        {
+          "check": 49,
+          "data": 51,
+          "sector": "X"
+        },
+        {
+          "check": 50,
+          "data": 206,
+          "sector": "X"
+        },
+        {
+          "check": 52,
+          "data": 54,
+          "sector": "X"
+        },
+        {
+          "check": 53,
+          "data": 209,
+          "sector": "X"
+        },
+        {
+          "check": 54,
+          "data": 222,
+          "sector": "X"
+        },
+        {
+          "check": 55,
+          "data": 57,
+          "sector": "X"
+        },
+        {
+          "check": 56,
+          "data": 224,
+          "sector": "X"
+        },
+        {
+          "check": 57,
+          "data": 52,
+          "sector": "X"
+        },
+        {
+          "check": 58,
+          "data": 48,
+          "sector": "X"
+        },
+        {
+          "check": 59,
+          "data": 227,
+          "sector": "X"
+        },
+        {
+          "check": 61,
+          "data": 229,
+          "sector": "X"
+        },
+        {
+          "check": 62,
+          "data": 230,
+          "sector": "X"
+        },
+        {
+          "check": 63,
+          "data": 70,
+          "sector": "X"
+        },
+        {
+          "check": 64,
+          "data": 220,
+          "sector": "X"
+        },
+        {
+          "check": 65,
+          "data": 101,
+          "sector": "X"
+        },
+        {
+          "check": 66,
+          "data": 68,
+          "sector": "X"
+        },
+        {
+          "check": 68,
+          "data": 63,
+          "sector": "X"
+        },
+        {
+          "check": 69,
+          "data": 225,
+          "sector": "X"
+        },
+        {
+          "check": 70,
+          "data": 60,
+          "sector": "X"
+        },
+        {
+          "check": 72,
+          "data": 240,
+          "sector": "X"
+        },
+        {
+          "check": 74,
+          "data": 242,
+          "sector": "X"
+        },
+        {
+          "check": 76,
+          "data": 112,
+          "sector": "X"
+        },
+        {
+          "check": 77,
+          "data": 113,
+          "sector": "X"
+        },
+        {
+          "check": 78,
+          "data": 234,
+          "sector": "X"
+        },
+        {
+          "check": 79,
+          "data": 226,
+          "sector": "X"
+        },
+        {
+          "check": 80,
+          "data": 236,
+          "sector": "X"
+        },
+        {
+          "check": 82,
+          "data": 238,
+          "sector": "X"
+        },
+        {
+          "check": 83,
+          "data": 119,
+          "sector": "X"
+        },
+        {
+          "check": 84,
+          "data": 86,
+          "sector": "X"
+        },
+        {
+          "check": 85,
+          "data": 87,
+          "sector": "X"
+        },
+        {
+          "check": 86,
+          "data": 254,
+          "sector": "X"
+        },
+        {
+          "check": 87,
+          "data": 89,
+          "sector": "X"
+        },
+        {
+          "check": 88,
+          "data": 124,
+          "sector": "X"
+        },
+        {
+          "check": 89,
+          "data": 245,
+          "sector": "X"
+        },
+        {
+          "check": 90,
+          "data": 85,
+          "sector": "X"
+        },
+        {
+          "check": 91,
+          "data": 93,
+          "sector": "X"
+        },
+        {
+          "check": 92,
+          "data": 128,
+          "sector": "X"
+        },
+        {
+          "check": 93,
+          "data": 88,
+          "sector": "X"
+        },
+        {
+          "check": 94,
+          "data": 84,
+          "sector": "X"
+        },
+        {
+          "check": 95,
+          "data": 251,
+          "sector": "X"
+        },
+        {
+          "check": 96,
+          "data": 252,
+          "sector": "X"
+        },
+        {
+          "check": 97,
+          "data": 244,
+          "sector": "X"
+        },
+        {
+          "check": 98,
+          "data": 134,
+          "sector": "X"
+        },
+        {
+          "check": 99,
+          "data": 255,
+          "sector": "X"
+        },
+        {
+          "check": 100,
+          "data": 268,
+          "sector": "X"
+        },
+        {
+          "check": 101,
+          "data": 137,
+          "sector": "X"
+        },
+        {
+          "check": 102,
+          "data": 249,
+          "sector": "X"
+        },
+        {
+          "check": 103,
+          "data": 139,
+          "sector": "X"
+        },
+        {
+          "check": 104,
+          "data": 260,
+          "sector": "X"
+        },
+        {
+          "check": 105,
+          "data": 100,
+          "sector": "X"
+        },
+        {
+          "check": 107,
+          "data": 263,
+          "sector": "X"
+        },
+        {
+          "check": 108,
+          "data": 115,
+          "sector": "X"
+        },
+        {
+          "check": 109,
+          "data": 1,
+          "sector": "X"
+        },
+        {
+          "check": 110,
+          "data": 2,
+          "sector": "X"
+        },
+        {
+          "check": 111,
+          "data": 118,
+          "sector": "X"
+        },
+        {
+          "check": 112,
+          "data": 280,
+          "sector": "X"
+        },
+        {
+          "check": 115,
+          "data": 271,
+          "sector": "X"
+        },
+        {
+          "check": 116,
+          "data": 272,
+          "sector": "X"
+        },
+        {
+          "check": 118,
+          "data": 286,
+          "sector": "X"
+        },
+        {
+          "check": 119,
+          "data": 11,
+          "sector": "X"
+        },
+        {
+          "check": 120,
+          "data": 276,
+          "sector": "X"
+        },
+        {
+          "check": 122,
+          "data": 14,
+          "sector": "X"
+        },
+        {
+          "check": 123,
+          "data": 270,
+          "sector": "X"
+        },
+        {
+          "check": 124,
+          "data": 126,
+          "sector": "X"
+        },
+        {
+          "check": 125,
+          "data": 149,
+          "sector": "X"
+        },
+        {
+          "check": 126,
+          "data": 282,
+          "sector": "X"
+        },
+        {
+          "check": 127,
+          "data": 274,
+          "sector": "X"
+        },
+        {
+          "check": 128,
+          "data": 275,
+          "sector": "X"
+        },
+        {
+          "check": 129,
+          "data": 264,
+          "sector": "X"
+        },
+        {
+          "check": 130,
+          "data": 120,
+          "sector": "X"
+        },
+        {
+          "check": 131,
+          "data": 287,
+          "sector": "X"
+        },
+        {
+          "check": 132,
+          "data": 144,
+          "sector": "X"
+        },
+        {
+          "check": 133,
+          "data": 145,
+          "sector": "X"
+        },
+        {
+          "check": 136,
+          "data": 138,
+          "sector": "X"
+        },
+        {
+          "check": 137,
+          "data": 29,
+          "sector": "X"
+        },
+        {
+          "check": 138,
+          "data": 140,
+          "sector": "X"
+        },
+        {
+          "check": 139,
+          "data": 163,
+          "sector": "X"
+        },
+        {
+          "check": 140,
+          "data": 32,
+          "sector": "X"
+        },
+        {
+          "check": 141,
+          "data": 136,
+          "sector": "X"
+        },
+        {
+          "check": 142,
+          "data": 154,
+          "sector": "X"
+        },
+        {
+          "check": 143,
+          "data": 155,
+          "sector": "X"
+        },
+        {
+          "check": 2,
+          "data": 122,
+          "sector": "Z"
+        },
+        {
+          "check": 3,
+          "data": 0,
+          "sector": "Z"
+        },
+        {
+          "check": 6,
+          "data": 258,
+          "sector": "Z"
+        },
+        {
+          "check": 7,
+          "data": 4,
+          "sector": "Z"
+        },
+        {
+          "check": 8,
+          "data": 150,
+          "sector": "Z"
+        },
+        {
+          "check": 9,
+          "data": 141,
+          "sector": "Z"
+        },
+        {
+          "check": 11,
+          "data": 148,
+          "sector": "Z"
+        },
+        {
+          "check": 12,
+          "data": 21,
+          "sector": "Z"
+        },
+        {
+          "check": 13,
+          "data": 167,
+          "sector": "Z"
+        },
+        {
+          "check": 14,
+          "data": 23,
+          "sector": "Z"
+        },
+        {
+          "check": 15,
+          "data": 12,
+          "sector": "Z"
+        },
+        {
+          "check": 16,
+          "data": 158,
+          "sector": "Z"
+        },
+        {
+          "check": 17,
+          "data": 5,
+          "sector": "Z"
+        },
+        {
+          "check": 19,
+          "data": 16,
+          "sector": "Z"
+        },
+        {
+          "check": 20,
+          "data": 157,
+          "sector": "Z"
+        },
+        {
+          "check": 21,
+          "data": 9,
+          "sector": "Z"
+        },
+        {
+          "check": 22,
+          "data": 10,
+          "sector": "Z"
+        },
+        {
+          "check": 23,
+          "data": 143,
+          "sector": "Z"
+        },
+        {
+          "check": 24,
+          "data": 33,
+          "sector": "Z"
+        },
+        {
+          "check": 25,
+          "data": 34,
+          "sector": "Z"
+        },
+        {
+          "check": 26,
+          "data": 175,
+          "sector": "Z"
+        },
+        {
+          "check": 27,
+          "data": 279,
+          "sector": "Z"
+        },
+        {
+          "check": 28,
+          "data": 25,
+          "sector": "Z"
+        },
+        {
+          "check": 29,
+          "data": 26,
+          "sector": "Z"
+        },
+        {
+          "check": 30,
+          "data": 6,
+          "sector": "Z"
+        },
+        {
+          "check": 31,
+          "data": 28,
+          "sector": "Z"
+        },
+        {
+          "check": 32,
+          "data": 169,
+          "sector": "Z"
+        },
+        {
+          "check": 33,
+          "data": 30,
+          "sector": "Z"
+        },
+        {
+          "check": 35,
+          "data": 172,
+          "sector": "Z"
+        },
+        {
+          "check": 36,
+          "data": 45,
+          "sector": "Z"
+        },
+        {
+          "check": 37,
+          "data": 191,
+          "sector": "Z"
+        },
+        {
+          "check": 38,
+          "data": 47,
+          "sector": "Z"
+        },
+        {
+          "check": 39,
+          "data": 36,
+          "sector": "Z"
+        },
+        {
+          "check": 40,
+          "data": 182,
+          "sector": "Z"
+        },
+        {
+          "check": 41,
+          "data": 38,
+          "sector": "Z"
+        },
+        {
+          "check": 43,
+          "data": 185,
+          "sector": "Z"
+        },
+        {
+          "check": 44,
+          "data": 20,
+          "sector": "Z"
+        },
+        {
+          "check": 45,
+          "data": 153,
+          "sector": "Z"
+        },
+        {
+          "check": 46,
+          "data": 43,
+          "sector": "Z"
+        },
+        {
+          "check": 47,
+          "data": 44,
+          "sector": "Z"
+        },
+        {
+          "check": 50,
+          "data": 59,
+          "sector": "Z"
+        },
+        {
+          "check": 51,
+          "data": 159,
+          "sector": "Z"
+        },
+        {
+          "check": 52,
+          "data": 49,
+          "sector": "Z"
+        },
+        {
+          "check": 53,
+          "data": 202,
+          "sector": "Z"
+        },
+        {
+          "check": 56,
+          "data": 53,
+          "sector": "Z"
+        },
+        {
+          "check": 57,
+          "data": 165,
+          "sector": "Z"
+        },
+        {
+          "check": 58,
+          "data": 200,
+          "sector": "Z"
+        },
+        {
+          "check": 59,
+          "data": 201,
+          "sector": "Z"
+        },
+        {
+          "check": 60,
+          "data": 69,
+          "sector": "Z"
+        },
+        {
+          "check": 62,
+          "data": 211,
+          "sector": "Z"
+        },
+        {
+          "check": 65,
+          "data": 62,
+          "sector": "Z"
+        },
+        {
+          "check": 66,
+          "data": 42,
+          "sector": "Z"
+        },
+        {
+          "check": 67,
+          "data": 64,
+          "sector": "Z"
+        },
+        {
+          "check": 70,
+          "data": 212,
+          "sector": "Z"
+        },
+        {
+          "check": 72,
+          "data": 180,
+          "sector": "Z"
+        },
+        {
+          "check": 74,
+          "data": 223,
+          "sector": "Z"
+        },
+        {
+          "check": 75,
+          "data": 183,
+          "sector": "Z"
+        },
+        {
+          "check": 76,
+          "data": 73,
+          "sector": "Z"
+        },
+        {
+          "check": 78,
+          "data": 75,
+          "sector": "Z"
+        },
+        {
+          "check": 79,
+          "data": 221,
+          "sector": "Z"
+        },
+        {
+          "check": 81,
+          "data": 78,
+          "sector": "Z"
+        },
+        {
+          "check": 84,
+          "data": 192,
+          "sector": "Z"
+        },
+        {
+          "check": 85,
+          "data": 239,
+          "sector": "Z"
+        },
+        {
+          "check": 86,
+          "data": 74,
+          "sector": "Z"
+        },
+        {
+          "check": 87,
+          "data": 195,
+          "sector": "Z"
+        },
+        {
+          "check": 88,
+          "data": 76,
+          "sector": "Z"
+        },
+        {
+          "check": 90,
+          "data": 66,
+          "sector": "Z"
+        },
+        {
+          "check": 91,
+          "data": 67,
+          "sector": "Z"
+        },
+        {
+          "check": 94,
+          "data": 91,
+          "sector": "Z"
+        },
+        {
+          "check": 95,
+          "data": 232,
+          "sector": "Z"
+        },
+        {
+          "check": 96,
+          "data": 72,
+          "sector": "Z"
+        },
+        {
+          "check": 97,
+          "data": 106,
+          "sector": "Z"
+        },
+        {
+          "check": 99,
+          "data": 207,
+          "sector": "Z"
+        },
+        {
+          "check": 101,
+          "data": 77,
+          "sector": "Z"
+        },
+        {
+          "check": 102,
+          "data": 90,
+          "sector": "Z"
+        },
+        {
+          "check": 103,
+          "data": 79,
+          "sector": "Z"
+        },
+        {
+          "check": 104,
+          "data": 241,
+          "sector": "Z"
+        },
+        {
+          "check": 106,
+          "data": 103,
+          "sector": "Z"
+        },
+        {
+          "check": 107,
+          "data": 95,
+          "sector": "Z"
+        },
+        {
+          "check": 108,
+          "data": 216,
+          "sector": "Z"
+        },
+        {
+          "check": 109,
+          "data": 97,
+          "sector": "Z"
+        },
+        {
+          "check": 110,
+          "data": 259,
+          "sector": "Z"
+        },
+        {
+          "check": 111,
+          "data": 219,
+          "sector": "Z"
+        },
+        {
+          "check": 113,
+          "data": 262,
+          "sector": "Z"
+        },
+        {
+          "check": 114,
+          "data": 111,
+          "sector": "Z"
+        },
+        {
+          "check": 115,
+          "data": 257,
+          "sector": "Z"
+        },
+        {
+          "check": 116,
+          "data": 253,
+          "sector": "Z"
+        },
+        {
+          "check": 117,
+          "data": 114,
+          "sector": "Z"
+        },
+        {
+          "check": 118,
+          "data": 94,
+          "sector": "Z"
+        },
+        {
+          "check": 119,
+          "data": 107,
+          "sector": "Z"
+        },
+        {
+          "check": 120,
+          "data": 108,
+          "sector": "Z"
+        },
+        {
+          "check": 122,
+          "data": 110,
+          "sector": "Z"
+        },
+        {
+          "check": 123,
+          "data": 231,
+          "sector": "Z"
+        },
+        {
+          "check": 124,
+          "data": 266,
+          "sector": "Z"
+        },
+        {
+          "check": 126,
+          "data": 102,
+          "sector": "Z"
+        },
+        {
+          "check": 127,
+          "data": 269,
+          "sector": "Z"
+        },
+        {
+          "check": 128,
+          "data": 116,
+          "sector": "Z"
+        },
+        {
+          "check": 129,
+          "data": 237,
+          "sector": "Z"
+        },
+        {
+          "check": 130,
+          "data": 127,
+          "sector": "Z"
+        },
+        {
+          "check": 131,
+          "data": 273,
+          "sector": "Z"
+        },
+        {
+          "check": 133,
+          "data": 109,
+          "sector": "Z"
+        },
+        {
+          "check": 134,
+          "data": 283,
+          "sector": "Z"
+        },
+        {
+          "check": 135,
+          "data": 243,
+          "sector": "Z"
+        },
+        {
+          "check": 136,
+          "data": 285,
+          "sector": "Z"
+        },
+        {
+          "check": 137,
+          "data": 125,
+          "sector": "Z"
+        },
+        {
+          "check": 138,
+          "data": 135,
+          "sector": "Z"
+        },
+        {
+          "check": 139,
+          "data": 281,
+          "sector": "Z"
+        },
+        {
+          "check": 140,
+          "data": 277,
+          "sector": "Z"
+        },
+        {
+          "check": 141,
+          "data": 278,
+          "sector": "Z"
+        },
+        {
+          "check": 142,
+          "data": 284,
+          "sector": "Z"
+        }
+      ],
+      [
+        {
+          "check": 0,
+          "data": 168,
+          "sector": "X"
+        },
+        {
+          "check": 1,
+          "data": 169,
+          "sector": "X"
+        },
+        {
+          "check": 2,
+          "data": 170,
+          "sector": "X"
+        },
+        {
+          "check": 4,
+          "data": 160,
+          "sector": "X"
+        },
+        {
+          "check": 5,
+          "data": 173,
+          "sector": "X"
+        },
+        {
+          "check": 6,
+          "data": 153,
+          "sector": "X"
+        },
+        {
+          "check": 7,
+          "data": 43,
+          "sector": "X"
+        },
+        {
+          "check": 8,
+          "data": 3,
+          "sector": "X"
+        },
+        {
+          "check": 9,
+          "data": 4,
+          "sector": "X"
+        },
+        {
+          "check": 10,
+          "data": 0,
+          "sector": "X"
+        },
+        {
+          "check": 11,
+          "data": 6,
+          "sector": "X"
+        },
+        {
+          "check": 12,
+          "data": 159,
+          "sector": "X"
+        },
+        {
+          "check": 13,
+          "data": 49,
+          "sector": "X"
+        },
+        {
+          "check": 14,
+          "data": 50,
+          "sector": "X"
+        },
+        {
+          "check": 15,
+          "data": 183,
+          "sector": "X"
+        },
+        {
+          "check": 16,
+          "data": 184,
+          "sector": "X"
+        },
+        {
+          "check": 17,
+          "data": 185,
+          "sector": "X"
+        },
+        {
+          "check": 18,
+          "data": 13,
+          "sector": "X"
+        },
+        {
+          "check": 19,
+          "data": 175,
+          "sector": "X"
+        },
+        {
+          "check": 20,
+          "data": 188,
+          "sector": "X"
+        },
+        {
+          "check": 21,
+          "data": 23,
+          "sector": "X"
+        },
+        {
+          "check": 22,
+          "data": 157,
+          "sector": "X"
+        },
+        {
+          "check": 23,
+          "data": 191,
+          "sector": "X"
+        },
+        {
+          "check": 24,
+          "data": 192,
+          "sector": "X"
+        },
+        {
+          "check": 25,
+          "data": 181,
+          "sector": "X"
+        },
+        {
+          "check": 26,
+          "data": 62,
+          "sector": "X"
+        },
+        {
+          "check": 27,
+          "data": 34,
+          "sector": "X"
+        },
+        {
+          "check": 28,
+          "data": 196,
+          "sector": "X"
+        },
+        {
+          "check": 29,
+          "data": 197,
+          "sector": "X"
+        },
+        {
+          "check": 30,
+          "data": 177,
+          "sector": "X"
+        },
+        {
+          "check": 32,
+          "data": 179,
+          "sector": "X"
+        },
+        {
+          "check": 33,
+          "data": 201,
+          "sector": "X"
+        },
+        {
+          "check": 34,
+          "data": 190,
+          "sector": "X"
+        },
+        {
+          "check": 35,
+          "data": 30,
+          "sector": "X"
+        },
+        {
+          "check": 37,
+          "data": 193,
+          "sector": "X"
+        },
+        {
+          "check": 40,
+          "data": 187,
+          "sector": "X"
+        },
+        {
+          "check": 41,
+          "data": 36,
+          "sector": "X"
+        },
+        {
+          "check": 42,
+          "data": 210,
+          "sector": "X"
+        },
+        {
+          "check": 43,
+          "data": 199,
+          "sector": "X"
+        },
+        {
+          "check": 45,
+          "data": 213,
+          "sector": "X"
+        },
+        {
+          "check": 47,
+          "data": 182,
+          "sector": "X"
+        },
+        {
+          "check": 48,
+          "data": 204,
+          "sector": "X"
+        },
+        {
+          "check": 49,
+          "data": 205,
+          "sector": "X"
+        },
+        {
+          "check": 50,
+          "data": 86,
+          "sector": "X"
+        },
+        {
+          "check": 51,
+          "data": 58,
+          "sector": "X"
+        },
+        {
+          "check": 52,
+          "data": 208,
+          "sector": "X"
+        },
+        {
+          "check": 53,
+          "data": 89,
+          "sector": "X"
+        },
+        {
+          "check": 56,
+          "data": 212,
+          "sector": "X"
+        },
+        {
+          "check": 57,
+          "data": 225,
+          "sector": "X"
+        },
+        {
+          "check": 58,
+          "data": 214,
+          "sector": "X"
+        },
+        {
+          "check": 59,
+          "data": 215,
+          "sector": "X"
+        },
+        {
+          "check": 60,
+          "data": 216,
+          "sector": "X"
+        },
+        {
+          "check": 61,
+          "data": 63,
+          "sector": "X"
+        },
+        {
+          "check": 62,
+          "data": 218,
+          "sector": "X"
+        },
+        {
+          "check": 63,
+          "data": 231,
+          "sector": "X"
+        },
+        {
+          "check": 64,
+          "data": 232,
+          "sector": "X"
+        },
+        {
+          "check": 65,
+          "data": 221,
+          "sector": "X"
+        },
+        {
+          "check": 66,
+          "data": 222,
+          "sector": "X"
+        },
+        {
+          "check": 67,
+          "data": 69,
+          "sector": "X"
+        },
+        {
+          "check": 68,
+          "data": 236,
+          "sector": "X"
+        },
+        {
+          "check": 70,
+          "data": 106,
+          "sector": "X"
+        },
+        {
+          "check": 71,
+          "data": 206,
+          "sector": "X"
+        },
+        {
+          "check": 72,
+          "data": 74,
+          "sector": "X"
+        },
+        {
+          "check": 73,
+          "data": 229,
+          "sector": "X"
+        },
+        {
+          "check": 74,
+          "data": 110,
+          "sector": "X"
+        },
+        {
+          "check": 75,
+          "data": 82,
+          "sector": "X"
+        },
+        {
+          "check": 76,
+          "data": 244,
+          "sector": "X"
+        },
+        {
+          "check": 77,
+          "data": 233,
+          "sector": "X"
+        },
+        {
+          "check": 78,
+          "data": 73,
+          "sector": "X"
+        },
+        {
+          "check": 80,
+          "data": 248,
+          "sector": "X"
+        },
+        {
+          "check": 81,
+          "data": 237,
+          "sector": "X"
+        },
+        {
+          "check": 82,
+          "data": 77,
+          "sector": "X"
+        },
+        {
+          "check": 83,
+          "data": 251,
+          "sector": "X"
+        },
+        {
+          "check": 84,
+          "data": 240,
+          "sector": "X"
+        },
+        {
+          "check": 85,
+          "data": 241,
+          "sector": "X"
+        },
+        {
+          "check": 86,
+          "data": 93,
+          "sector": "X"
+        },
+        {
+          "check": 87,
+          "data": 94,
+          "sector": "X"
+        },
+        {
+          "check": 89,
+          "data": 257,
+          "sector": "X"
+        },
+        {
+          "check": 90,
+          "data": 246,
+          "sector": "X"
+        },
+        {
+          "check": 91,
+          "data": 247,
+          "sector": "X"
+        },
+        {
+          "check": 92,
+          "data": 260,
+          "sector": "X"
+        },
+        {
+          "check": 93,
+          "data": 261,
+          "sector": "X"
+        },
+        {
+          "check": 94,
+          "data": 262,
+          "sector": "X"
+        },
+        {
+          "check": 96,
+          "data": 98,
+          "sector": "X"
+        },
+        {
+          "check": 97,
+          "data": 253,
+          "sector": "X"
+        },
+        {
+          "check": 98,
+          "data": 254,
+          "sector": "X"
+        },
+        {
+          "check": 99,
+          "data": 101,
+          "sector": "X"
+        },
+        {
+          "check": 100,
+          "data": 256,
+          "sector": "X"
+        },
+        {
+          "check": 101,
+          "data": 269,
+          "sector": "X"
+        },
+        {
+          "check": 102,
+          "data": 270,
+          "sector": "X"
+        },
+        {
+          "check": 106,
+          "data": 96,
+          "sector": "X"
+        },
+        {
+          "check": 108,
+          "data": 255,
+          "sector": "X"
+        },
+        {
+          "check": 109,
+          "data": 265,
+          "sector": "X"
+        },
+        {
+          "check": 110,
+          "data": 266,
+          "sector": "X"
+        },
+        {
+          "check": 111,
+          "data": 258,
+          "sector": "X"
+        },
+        {
+          "check": 112,
+          "data": 119,
+          "sector": "X"
+        },
+        {
+          "check": 113,
+          "data": 281,
+          "sector": "X"
+        },
+        {
+          "check": 114,
+          "data": 282,
+          "sector": "X"
+        },
+        {
+          "check": 115,
+          "data": 117,
+          "sector": "X"
+        },
+        {
+          "check": 116,
+          "data": 263,
+          "sector": "X"
+        },
+        {
+          "check": 117,
+          "data": 9,
+          "sector": "X"
+        },
+        {
+          "check": 119,
+          "data": 275,
+          "sector": "X"
+        },
+        {
+          "check": 120,
+          "data": 267,
+          "sector": "X"
+        },
+        {
+          "check": 121,
+          "data": 277,
+          "sector": "X"
+        },
+        {
+          "check": 122,
+          "data": 278,
+          "sector": "X"
+        },
+        {
+          "check": 123,
+          "data": 125,
+          "sector": "X"
+        },
+        {
+          "check": 124,
+          "data": 16,
+          "sector": "X"
+        },
+        {
+          "check": 125,
+          "data": 17,
+          "sector": "X"
+        },
+        {
+          "check": 126,
+          "data": 121,
+          "sector": "X"
+        },
+        {
+          "check": 127,
+          "data": 283,
+          "sector": "X"
+        },
+        {
+          "check": 128,
+          "data": 284,
+          "sector": "X"
+        },
+        {
+          "check": 130,
+          "data": 286,
+          "sector": "X"
+        },
+        {
+          "check": 131,
+          "data": 155,
+          "sector": "X"
+        },
+        {
+          "check": 132,
+          "data": 139,
+          "sector": "X"
+        },
+        {
+          "check": 134,
+          "data": 26,
+          "sector": "X"
+        },
+        {
+          "check": 135,
+          "data": 147,
+          "sector": "X"
+        },
+        {
+          "check": 136,
+          "data": 28,
+          "sector": "X"
+        },
+        {
+          "check": 137,
+          "data": 149,
+          "sector": "X"
+        },
+        {
+          "check": 138,
+          "data": 162,
+          "sector": "X"
+        },
+        {
+          "check": 139,
+          "data": 151,
+          "sector": "X"
+        },
+        {
+          "check": 140,
+          "data": 164,
+          "sector": "X"
+        },
+        {
+          "check": 142,
+          "data": 132,
+          "sector": "X"
+        },
+        {
+          "check": 143,
+          "data": 35,
+          "sector": "X"
+        },
+        {
+          "check": 0,
+          "data": 252,
+          "sector": "Z"
+        },
+        {
+          "check": 1,
+          "data": 10,
+          "sector": "Z"
+        },
+        {
+          "check": 2,
+          "data": 11,
+          "sector": "Z"
+        },
+        {
+          "check": 3,
+          "data": 123,
+          "sector": "Z"
+        },
+        {
+          "check": 4,
+          "data": 146,
+          "sector": "Z"
+        },
+        {
+          "check": 5,
+          "data": 2,
+          "sector": "Z"
+        },
+        {
+          "check": 7,
+          "data": 127,
+          "sector": "Z"
+        },
+        {
+          "check": 8,
+          "data": 128,
+          "sector": "Z"
+        },
+        {
+          "check": 9,
+          "data": 129,
+          "sector": "Z"
+        },
+        {
+          "check": 10,
+          "data": 152,
+          "sector": "Z"
+        },
+        {
+          "check": 11,
+          "data": 131,
+          "sector": "Z"
+        },
+        {
+          "check": 12,
+          "data": 161,
+          "sector": "Z"
+        },
+        {
+          "check": 16,
+          "data": 268,
+          "sector": "Z"
+        },
+        {
+          "check": 17,
+          "data": 137,
+          "sector": "Z"
+        },
+        {
+          "check": 18,
+          "data": 15,
+          "sector": "Z"
+        },
+        {
+          "check": 20,
+          "data": 272,
+          "sector": "Z"
+        },
+        {
+          "check": 21,
+          "data": 163,
+          "sector": "Z"
+        },
+        {
+          "check": 22,
+          "data": 274,
+          "sector": "Z"
+        },
+        {
+          "check": 23,
+          "data": 20,
+          "sector": "Z"
+        },
+        {
+          "check": 25,
+          "data": 1,
+          "sector": "Z"
+        },
+        {
+          "check": 26,
+          "data": 14,
+          "sector": "Z"
+        },
+        {
+          "check": 29,
+          "data": 178,
+          "sector": "Z"
+        },
+        {
+          "check": 30,
+          "data": 18,
+          "sector": "Z"
+        },
+        {
+          "check": 31,
+          "data": 7,
+          "sector": "Z"
+        },
+        {
+          "check": 32,
+          "data": 8,
+          "sector": "Z"
+        },
+        {
+          "check": 33,
+          "data": 285,
+          "sector": "Z"
+        },
+        {
+          "check": 34,
+          "data": 31,
+          "sector": "Z"
+        },
+        {
+          "check": 36,
+          "data": 24,
+          "sector": "Z"
+        },
+        {
+          "check": 37,
+          "data": 145,
+          "sector": "Z"
+        },
+        {
+          "check": 38,
+          "data": 180,
+          "sector": "Z"
+        },
+        {
+          "check": 41,
+          "data": 29,
+          "sector": "Z"
+        },
+        {
+          "check": 42,
+          "data": 150,
+          "sector": "Z"
+        },
+        {
+          "check": 43,
+          "data": 19,
+          "sector": "Z"
+        },
+        {
+          "check": 44,
+          "data": 41,
+          "sector": "Z"
+        },
+        {
+          "check": 45,
+          "data": 21,
+          "sector": "Z"
+        },
+        {
+          "check": 46,
+          "data": 22,
+          "sector": "Z"
+        },
+        {
+          "check": 47,
+          "data": 189,
+          "sector": "Z"
+        },
+        {
+          "check": 48,
+          "data": 156,
+          "sector": "Z"
+        },
+        {
+          "check": 49,
+          "data": 25,
+          "sector": "Z"
+        },
+        {
+          "check": 50,
+          "data": 38,
+          "sector": "Z"
+        },
+        {
+          "check": 51,
+          "data": 200,
+          "sector": "Z"
+        },
+        {
+          "check": 53,
+          "data": 195,
+          "sector": "Z"
+        },
+        {
+          "check": 54,
+          "data": 51,
+          "sector": "Z"
+        },
+        {
+          "check": 55,
+          "data": 52,
+          "sector": "Z"
+        },
+        {
+          "check": 56,
+          "data": 32,
+          "sector": "Z"
+        },
+        {
+          "check": 57,
+          "data": 33,
+          "sector": "Z"
+        },
+        {
+          "check": 58,
+          "data": 46,
+          "sector": "Z"
+        },
+        {
+          "check": 59,
+          "data": 47,
+          "sector": "Z"
+        },
+        {
+          "check": 61,
+          "data": 70,
+          "sector": "Z"
+        },
+        {
+          "check": 63,
+          "data": 171,
+          "sector": "Z"
+        },
+        {
+          "check": 64,
+          "data": 40,
+          "sector": "Z"
+        },
+        {
+          "check": 65,
+          "data": 53,
+          "sector": "Z"
+        },
+        {
+          "check": 66,
+          "data": 174,
+          "sector": "Z"
+        },
+        {
+          "check": 68,
+          "data": 56,
+          "sector": "Z"
+        },
+        {
+          "check": 69,
+          "data": 45,
+          "sector": "Z"
+        },
+        {
+          "check": 70,
+          "data": 67,
+          "sector": "Z"
+        },
+        {
+          "check": 71,
+          "data": 59,
+          "sector": "Z"
+        },
+        {
+          "check": 72,
+          "data": 48,
+          "sector": "Z"
+        },
+        {
+          "check": 73,
+          "data": 227,
+          "sector": "Z"
+        },
+        {
+          "check": 74,
+          "data": 83,
+          "sector": "Z"
+        },
+        {
+          "check": 75,
+          "data": 72,
+          "sector": "Z"
+        },
+        {
+          "check": 77,
+          "data": 65,
+          "sector": "Z"
+        },
+        {
+          "check": 78,
+          "data": 66,
+          "sector": "Z"
+        },
+        {
+          "check": 79,
+          "data": 55,
+          "sector": "Z"
+        },
+        {
+          "check": 80,
+          "data": 217,
+          "sector": "Z"
+        },
+        {
+          "check": 81,
+          "data": 57,
+          "sector": "Z"
+        },
+        {
+          "check": 82,
+          "data": 79,
+          "sector": "Z"
+        },
+        {
+          "check": 83,
+          "data": 220,
+          "sector": "Z"
+        },
+        {
+          "check": 84,
+          "data": 60,
+          "sector": "Z"
+        },
+        {
+          "check": 85,
+          "data": 61,
+          "sector": "Z"
+        },
+        {
+          "check": 86,
+          "data": 235,
+          "sector": "Z"
+        },
+        {
+          "check": 87,
+          "data": 84,
+          "sector": "Z"
+        },
+        {
+          "check": 88,
+          "data": 85,
+          "sector": "Z"
+        },
+        {
+          "check": 89,
+          "data": 238,
+          "sector": "Z"
+        },
+        {
+          "check": 90,
+          "data": 198,
+          "sector": "Z"
+        },
+        {
+          "check": 91,
+          "data": 88,
+          "sector": "Z"
+        },
+        {
+          "check": 92,
+          "data": 68,
+          "sector": "Z"
+        },
+        {
+          "check": 93,
+          "data": 81,
+          "sector": "Z"
+        },
+        {
+          "check": 94,
+          "data": 202,
+          "sector": "Z"
+        },
+        {
+          "check": 95,
+          "data": 92,
+          "sector": "Z"
+        },
+        {
+          "check": 96,
+          "data": 105,
+          "sector": "Z"
+        },
+        {
+          "check": 98,
+          "data": 107,
+          "sector": "Z"
+        },
+        {
+          "check": 99,
+          "data": 87,
+          "sector": "Z"
+        },
+        {
+          "check": 100,
+          "data": 97,
+          "sector": "Z"
+        },
+        {
+          "check": 101,
+          "data": 243,
+          "sector": "Z"
+        },
+        {
+          "check": 103,
+          "data": 245,
+          "sector": "Z"
+        },
+        {
+          "check": 104,
+          "data": 80,
+          "sector": "Z"
+        },
+        {
+          "check": 105,
+          "data": 102,
+          "sector": "Z"
+        },
+        {
+          "check": 107,
+          "data": 249,
+          "sector": "Z"
+        },
+        {
+          "check": 109,
+          "data": 118,
+          "sector": "Z"
+        },
+        {
+          "check": 111,
+          "data": 108,
+          "sector": "Z"
+        },
+        {
+          "check": 112,
+          "data": 109,
+          "sector": "Z"
+        },
+        {
+          "check": 114,
+          "data": 90,
+          "sector": "Z"
+        },
+        {
+          "check": 115,
+          "data": 223,
+          "sector": "Z"
+        },
+        {
+          "check": 116,
+          "data": 104,
+          "sector": "Z"
+        },
+        {
+          "check": 119,
+          "data": 116,
+          "sector": "Z"
+        },
+        {
+          "check": 120,
+          "data": 228,
+          "sector": "Z"
+        },
+        {
+          "check": 121,
+          "data": 130,
+          "sector": "Z"
+        },
+        {
+          "check": 122,
+          "data": 230,
+          "sector": "Z"
+        },
+        {
+          "check": 123,
+          "data": 99,
+          "sector": "Z"
+        },
+        {
+          "check": 124,
+          "data": 112,
+          "sector": "Z"
+        },
+        {
+          "check": 125,
+          "data": 113,
+          "sector": "Z"
+        },
+        {
+          "check": 126,
+          "data": 234,
+          "sector": "Z"
+        },
+        {
+          "check": 127,
+          "data": 103,
+          "sector": "Z"
+        },
+        {
+          "check": 129,
+          "data": 271,
+          "sector": "Z"
+        },
+        {
+          "check": 132,
+          "data": 141,
+          "sector": "Z"
+        },
+        {
+          "check": 133,
+          "data": 142,
+          "sector": "Z"
+        },
+        {
+          "check": 134,
+          "data": 143,
+          "sector": "Z"
+        },
+        {
+          "check": 136,
+          "data": 133,
+          "sector": "Z"
+        },
+        {
+          "check": 137,
+          "data": 134,
+          "sector": "Z"
+        },
+        {
+          "check": 138,
+          "data": 114,
+          "sector": "Z"
+        },
+        {
+          "check": 139,
+          "data": 115,
+          "sector": "Z"
+        },
+        {
+          "check": 141,
+          "data": 138,
+          "sector": "Z"
+        },
+        {
+          "check": 142,
+          "data": 250,
+          "sector": "Z"
+        },
+        {
+          "check": 143,
+          "data": 280,
+          "sector": "Z"
+        }
+      ],
+      [
+        {
+          "check": 0,
+          "data": 156,
+          "sector": "X"
+        },
+        {
+          "check": 1,
+          "data": 37,
+          "sector": "X"
+        },
+        {
+          "check": 2,
+          "data": 9,
+          "sector": "X"
+        },
+        {
+          "check": 3,
+          "data": 150,
+          "sector": "X"
+        },
+        {
+          "check": 4,
+          "data": 151,
+          "sector": "X"
+        },
+        {
+          "check": 5,
+          "data": 0,
+          "sector": "X"
+        },
+        {
+          "check": 6,
+          "data": 1,
+          "sector": "X"
+        },
+        {
+          "check": 7,
+          "data": 163,
+          "sector": "X"
+        },
+        {
+          "check": 8,
+          "data": 164,
+          "sector": "X"
+        },
+        {
+          "check": 9,
+          "data": 11,
+          "sector": "X"
+        },
+        {
+          "check": 10,
+          "data": 46,
+          "sector": "X"
+        },
+        {
+          "check": 11,
+          "data": 167,
+          "sector": "X"
+        },
+        {
+          "check": 12,
+          "data": 180,
+          "sector": "X"
+        },
+        {
+          "check": 13,
+          "data": 181,
+          "sector": "X"
+        },
+        {
+          "check": 14,
+          "data": 21,
+          "sector": "X"
+        },
+        {
+          "check": 15,
+          "data": 171,
+          "sector": "X"
+        },
+        {
+          "check": 16,
+          "data": 172,
+          "sector": "X"
+        },
+        {
+          "check": 17,
+          "data": 12,
+          "sector": "X"
+        },
+        {
+          "check": 18,
+          "data": 20,
+          "sector": "X"
+        },
+        {
+          "check": 19,
+          "data": 55,
+          "sector": "X"
+        },
+        {
+          "check": 20,
+          "data": 176,
+          "sector": "X"
+        },
+        {
+          "check": 21,
+          "data": 177,
+          "sector": "X"
+        },
+        {
+          "check": 22,
+          "data": 58,
+          "sector": "X"
+        },
+        {
+          "check": 23,
+          "data": 18,
+          "sector": "X"
+        },
+        {
+          "check": 24,
+          "data": 26,
+          "sector": "X"
+        },
+        {
+          "check": 25,
+          "data": 61,
+          "sector": "X"
+        },
+        {
+          "check": 26,
+          "data": 33,
+          "sector": "X"
+        },
+        {
+          "check": 27,
+          "data": 29,
+          "sector": "X"
+        },
+        {
+          "check": 28,
+          "data": 64,
+          "sector": "X"
+        },
+        {
+          "check": 29,
+          "data": 24,
+          "sector": "X"
+        },
+        {
+          "check": 30,
+          "data": 32,
+          "sector": "X"
+        },
+        {
+          "check": 31,
+          "data": 67,
+          "sector": "X"
+        },
+        {
+          "check": 32,
+          "data": 27,
+          "sector": "X"
+        },
+        {
+          "check": 33,
+          "data": 189,
+          "sector": "X"
+        },
+        {
+          "check": 34,
+          "data": 70,
+          "sector": "X"
+        },
+        {
+          "check": 35,
+          "data": 203,
+          "sector": "X"
+        },
+        {
+          "check": 36,
+          "data": 38,
+          "sector": "X"
+        },
+        {
+          "check": 37,
+          "data": 205,
+          "sector": "X"
+        },
+        {
+          "check": 38,
+          "data": 45,
+          "sector": "X"
+        },
+        {
+          "check": 39,
+          "data": 195,
+          "sector": "X"
+        },
+        {
+          "check": 40,
+          "data": 76,
+          "sector": "X"
+        },
+        {
+          "check": 41,
+          "data": 77,
+          "sector": "X"
+        },
+        {
+          "check": 42,
+          "data": 44,
+          "sector": "X"
+        },
+        {
+          "check": 43,
+          "data": 79,
+          "sector": "X"
+        },
+        {
+          "check": 44,
+          "data": 200,
+          "sector": "X"
+        },
+        {
+          "check": 45,
+          "data": 47,
+          "sector": "X"
+        },
+        {
+          "check": 46,
+          "data": 202,
+          "sector": "X"
+        },
+        {
+          "check": 47,
+          "data": 42,
+          "sector": "X"
+        },
+        {
+          "check": 48,
+          "data": 50,
+          "sector": "X"
+        },
+        {
+          "check": 49,
+          "data": 85,
+          "sector": "X"
+        },
+        {
+          "check": 50,
+          "data": 57,
+          "sector": "X"
+        },
+        {
+          "check": 51,
+          "data": 53,
+          "sector": "X"
+        },
+        {
+          "check": 52,
+          "data": 88,
+          "sector": "X"
+        },
+        {
+          "check": 53,
+          "data": 48,
+          "sector": "X"
+        },
+        {
+          "check": 54,
+          "data": 201,
+          "sector": "X"
+        },
+        {
+          "check": 55,
+          "data": 223,
+          "sector": "X"
+        },
+        {
+          "check": 56,
+          "data": 51,
+          "sector": "X"
+        },
+        {
+          "check": 57,
+          "data": 59,
+          "sector": "X"
+        },
+        {
+          "check": 58,
+          "data": 193,
+          "sector": "X"
+        },
+        {
+          "check": 59,
+          "data": 54,
+          "sector": "X"
+        },
+        {
+          "check": 60,
+          "data": 62,
+          "sector": "X"
+        },
+        {
+          "check": 61,
+          "data": 97,
+          "sector": "X"
+        },
+        {
+          "check": 62,
+          "data": 98,
+          "sector": "X"
+        },
+        {
+          "check": 63,
+          "data": 210,
+          "sector": "X"
+        },
+        {
+          "check": 64,
+          "data": 100,
+          "sector": "X"
+        },
+        {
+          "check": 65,
+          "data": 60,
+          "sector": "X"
+        },
+        {
+          "check": 66,
+          "data": 213,
+          "sector": "X"
+        },
+        {
+          "check": 67,
+          "data": 103,
+          "sector": "X"
+        },
+        {
+          "check": 68,
+          "data": 224,
+          "sector": "X"
+        },
+        {
+          "check": 69,
+          "data": 237,
+          "sector": "X"
+        },
+        {
+          "check": 70,
+          "data": 226,
+          "sector": "X"
+        },
+        {
+          "check": 71,
+          "data": 66,
+          "sector": "X"
+        },
+        {
+          "check": 72,
+          "data": 219,
+          "sector": "X"
+        },
+        {
+          "check": 73,
+          "data": 109,
+          "sector": "X"
+        },
+        {
+          "check": 74,
+          "data": 81,
+          "sector": "X"
+        },
+        {
+          "check": 75,
+          "data": 243,
+          "sector": "X"
+        },
+        {
+          "check": 76,
+          "data": 232,
+          "sector": "X"
+        },
+        {
+          "check": 77,
+          "data": 245,
+          "sector": "X"
+        },
+        {
+          "check": 78,
+          "data": 80,
+          "sector": "X"
+        },
+        {
+          "check": 79,
+          "data": 115,
+          "sector": "X"
+        },
+        {
+          "check": 80,
+          "data": 75,
+          "sector": "X"
+        },
+        {
+          "check": 81,
+          "data": 249,
+          "sector": "X"
+        },
+        {
+          "check": 82,
+          "data": 72,
+          "sector": "X"
+        },
+        {
+          "check": 83,
+          "data": 78,
+          "sector": "X"
+        },
+        {
+          "check": 84,
+          "data": 252,
+          "sector": "X"
+        },
+        {
+          "check": 85,
+          "data": 121,
+          "sector": "X"
+        },
+        {
+          "check": 86,
+          "data": 242,
+          "sector": "X"
+        },
+        {
+          "check": 87,
+          "data": 234,
+          "sector": "X"
+        },
+        {
+          "check": 88,
+          "data": 90,
+          "sector": "X"
+        },
+        {
+          "check": 89,
+          "data": 84,
+          "sector": "X"
+        },
+        {
+          "check": 90,
+          "data": 92,
+          "sector": "X"
+        },
+        {
+          "check": 91,
+          "data": 127,
+          "sector": "X"
+        },
+        {
+          "check": 92,
+          "data": 87,
+          "sector": "X"
+        },
+        {
+          "check": 93,
+          "data": 95,
+          "sector": "X"
+        },
+        {
+          "check": 94,
+          "data": 130,
+          "sector": "X"
+        },
+        {
+          "check": 95,
+          "data": 230,
+          "sector": "X"
+        },
+        {
+          "check": 96,
+          "data": 264,
+          "sector": "X"
+        },
+        {
+          "check": 97,
+          "data": 99,
+          "sector": "X"
+        },
+        {
+          "check": 98,
+          "data": 266,
+          "sector": "X"
+        },
+        {
+          "check": 99,
+          "data": 267,
+          "sector": "X"
+        },
+        {
+          "check": 100,
+          "data": 136,
+          "sector": "X"
+        },
+        {
+          "check": 101,
+          "data": 96,
+          "sector": "X"
+        },
+        {
+          "check": 102,
+          "data": 104,
+          "sector": "X"
+        },
+        {
+          "check": 103,
+          "data": 271,
+          "sector": "X"
+        },
+        {
+          "check": 104,
+          "data": 272,
+          "sector": "X"
+        },
+        {
+          "check": 105,
+          "data": 107,
+          "sector": "X"
+        },
+        {
+          "check": 106,
+          "data": 274,
+          "sector": "X"
+        },
+        {
+          "check": 107,
+          "data": 102,
+          "sector": "X"
+        },
+        {
+          "check": 108,
+          "data": 276,
+          "sector": "X"
+        },
+        {
+          "check": 109,
+          "data": 111,
+          "sector": "X"
+        },
+        {
+          "check": 110,
+          "data": 117,
+          "sector": "X"
+        },
+        {
+          "check": 111,
+          "data": 113,
+          "sector": "X"
+        },
+        {
+          "check": 112,
+          "data": 268,
+          "sector": "X"
+        },
+        {
+          "check": 113,
+          "data": 108,
+          "sector": "X"
+        },
+        {
+          "check": 114,
+          "data": 116,
+          "sector": "X"
+        },
+        {
+          "check": 115,
+          "data": 7,
+          "sector": "X"
+        },
+        {
+          "check": 116,
+          "data": 8,
+          "sector": "X"
+        },
+        {
+          "check": 117,
+          "data": 112,
+          "sector": "X"
+        },
+        {
+          "check": 118,
+          "data": 10,
+          "sector": "X"
+        },
+        {
+          "check": 119,
+          "data": 114,
+          "sector": "X"
+        },
+        {
+          "check": 120,
+          "data": 122,
+          "sector": "X"
+        },
+        {
+          "check": 121,
+          "data": 145,
+          "sector": "X"
+        },
+        {
+          "check": 122,
+          "data": 124,
+          "sector": "X"
+        },
+        {
+          "check": 123,
+          "data": 147,
+          "sector": "X"
+        },
+        {
+          "check": 124,
+          "data": 148,
+          "sector": "X"
+        },
+        {
+          "check": 125,
+          "data": 120,
+          "sector": "X"
+        },
+        {
+          "check": 126,
+          "data": 128,
+          "sector": "X"
+        },
+        {
+          "check": 127,
+          "data": 19,
+          "sector": "X"
+        },
+        {
+          "check": 128,
+          "data": 123,
+          "sector": "X"
+        },
+        {
+          "check": 129,
+          "data": 285,
+          "sector": "X"
+        },
+        {
+          "check": 130,
+          "data": 22,
+          "sector": "X"
+        },
+        {
+          "check": 131,
+          "data": 126,
+          "sector": "X"
+        },
+        {
+          "check": 132,
+          "data": 134,
+          "sector": "X"
+        },
+        {
+          "check": 133,
+          "data": 25,
+          "sector": "X"
+        },
+        {
+          "check": 134,
+          "data": 141,
+          "sector": "X"
+        },
+        {
+          "check": 135,
+          "data": 137,
+          "sector": "X"
+        },
+        {
+          "check": 136,
+          "data": 160,
+          "sector": "X"
+        },
+        {
+          "check": 137,
+          "data": 161,
+          "sector": "X"
+        },
+        {
+          "check": 138,
+          "data": 133,
+          "sector": "X"
+        },
+        {
+          "check": 139,
+          "data": 31,
+          "sector": "X"
+        },
+        {
+          "check": 140,
+          "data": 135,
+          "sector": "X"
+        },
+        {
+          "check": 141,
+          "data": 143,
+          "sector": "X"
+        },
+        {
+          "check": 142,
+          "data": 166,
+          "sector": "X"
+        },
+        {
+          "check": 143,
+          "data": 138,
+          "sector": "X"
+        },
+        {
+          "check": 0,
+          "data": 149,
+          "sector": "Z"
+        },
+        {
+          "check": 1,
+          "data": 253,
+          "sector": "Z"
+        },
+        {
+          "check": 2,
+          "data": 144,
+          "sector": "Z"
+        },
+        {
+          "check": 3,
+          "data": 152,
+          "sector": "Z"
+        },
+        {
+          "check": 4,
+          "data": 153,
+          "sector": "Z"
+        },
+        {
+          "check": 5,
+          "data": 125,
+          "sector": "Z"
+        },
+        {
+          "check": 6,
+          "data": 155,
+          "sector": "Z"
+        },
+        {
+          "check": 7,
+          "data": 259,
+          "sector": "Z"
+        },
+        {
+          "check": 8,
+          "data": 5,
+          "sector": "Z"
+        },
+        {
+          "check": 9,
+          "data": 146,
+          "sector": "Z"
+        },
+        {
+          "check": 10,
+          "data": 262,
+          "sector": "Z"
+        },
+        {
+          "check": 11,
+          "data": 263,
+          "sector": "Z"
+        },
+        {
+          "check": 12,
+          "data": 132,
+          "sector": "Z"
+        },
+        {
+          "check": 13,
+          "data": 162,
+          "sector": "Z"
+        },
+        {
+          "check": 14,
+          "data": 2,
+          "sector": "Z"
+        },
+        {
+          "check": 15,
+          "data": 3,
+          "sector": "Z"
+        },
+        {
+          "check": 16,
+          "data": 4,
+          "sector": "Z"
+        },
+        {
+          "check": 17,
+          "data": 159,
+          "sector": "Z"
+        },
+        {
+          "check": 18,
+          "data": 6,
+          "sector": "Z"
+        },
+        {
+          "check": 19,
+          "data": 139,
+          "sector": "Z"
+        },
+        {
+          "check": 20,
+          "data": 140,
+          "sector": "Z"
+        },
+        {
+          "check": 21,
+          "data": 158,
+          "sector": "Z"
+        },
+        {
+          "check": 22,
+          "data": 142,
+          "sector": "Z"
+        },
+        {
+          "check": 23,
+          "data": 165,
+          "sector": "Z"
+        },
+        {
+          "check": 24,
+          "data": 173,
+          "sector": "Z"
+        },
+        {
+          "check": 25,
+          "data": 174,
+          "sector": "Z"
+        },
+        {
+          "check": 26,
+          "data": 168,
+          "sector": "Z"
+        },
+        {
+          "check": 27,
+          "data": 169,
+          "sector": "Z"
+        },
+        {
+          "check": 28,
+          "data": 280,
+          "sector": "Z"
+        },
+        {
+          "check": 29,
+          "data": 17,
+          "sector": "Z"
+        },
+        {
+          "check": 30,
+          "data": 179,
+          "sector": "Z"
+        },
+        {
+          "check": 31,
+          "data": 283,
+          "sector": "Z"
+        },
+        {
+          "check": 32,
+          "data": 284,
+          "sector": "Z"
+        },
+        {
+          "check": 33,
+          "data": 170,
+          "sector": "Z"
+        },
+        {
+          "check": 34,
+          "data": 286,
+          "sector": "Z"
+        },
+        {
+          "check": 35,
+          "data": 23,
+          "sector": "Z"
+        },
+        {
+          "check": 36,
+          "data": 185,
+          "sector": "Z"
+        },
+        {
+          "check": 37,
+          "data": 13,
+          "sector": "Z"
+        },
+        {
+          "check": 38,
+          "data": 14,
+          "sector": "Z"
+        },
+        {
+          "check": 39,
+          "data": 15,
+          "sector": "Z"
+        },
+        {
+          "check": 40,
+          "data": 16,
+          "sector": "Z"
+        },
+        {
+          "check": 41,
+          "data": 183,
+          "sector": "Z"
+        },
+        {
+          "check": 42,
+          "data": 184,
+          "sector": "Z"
+        },
+        {
+          "check": 43,
+          "data": 40,
+          "sector": "Z"
+        },
+        {
+          "check": 44,
+          "data": 186,
+          "sector": "Z"
+        },
+        {
+          "check": 45,
+          "data": 182,
+          "sector": "Z"
+        },
+        {
+          "check": 46,
+          "data": 154,
+          "sector": "Z"
+        },
+        {
+          "check": 47,
+          "data": 35,
+          "sector": "Z"
+        },
+        {
+          "check": 48,
+          "data": 197,
+          "sector": "Z"
+        },
+        {
+          "check": 49,
+          "data": 157,
+          "sector": "Z"
+        },
+        {
+          "check": 50,
+          "data": 192,
+          "sector": "Z"
+        },
+        {
+          "check": 51,
+          "data": 39,
+          "sector": "Z"
+        },
+        {
+          "check": 52,
+          "data": 28,
+          "sector": "Z"
+        },
+        {
+          "check": 53,
+          "data": 41,
+          "sector": "Z"
+        },
+        {
+          "check": 54,
+          "data": 30,
+          "sector": "Z"
+        },
+        {
+          "check": 55,
+          "data": 43,
+          "sector": "Z"
+        },
+        {
+          "check": 56,
+          "data": 198,
+          "sector": "Z"
+        },
+        {
+          "check": 57,
+          "data": 194,
+          "sector": "Z"
+        },
+        {
+          "check": 58,
+          "data": 34,
+          "sector": "Z"
+        },
+        {
+          "check": 59,
+          "data": 56,
+          "sector": "Z"
+        },
+        {
+          "check": 60,
+          "data": 36,
+          "sector": "Z"
+        },
+        {
+          "check": 61,
+          "data": 49,
+          "sector": "Z"
+        },
+        {
+          "check": 62,
+          "data": 204,
+          "sector": "Z"
+        },
+        {
+          "check": 63,
+          "data": 212,
+          "sector": "Z"
+        },
+        {
+          "check": 64,
+          "data": 52,
+          "sector": "Z"
+        },
+        {
+          "check": 65,
+          "data": 207,
+          "sector": "Z"
+        },
+        {
+          "check": 66,
+          "data": 215,
+          "sector": "Z"
+        },
+        {
+          "check": 67,
+          "data": 175,
+          "sector": "Z"
+        },
+        {
+          "check": 68,
+          "data": 65,
+          "sector": "Z"
+        },
+        {
+          "check": 69,
+          "data": 206,
+          "sector": "Z"
+        },
+        {
+          "check": 70,
+          "data": 178,
+          "sector": "Z"
+        },
+        {
+          "check": 71,
+          "data": 68,
+          "sector": "Z"
+        },
+        {
+          "check": 72,
+          "data": 221,
+          "sector": "Z"
+        },
+        {
+          "check": 73,
+          "data": 222,
+          "sector": "Z"
+        },
+        {
+          "check": 74,
+          "data": 216,
+          "sector": "Z"
+        },
+        {
+          "check": 75,
+          "data": 63,
+          "sector": "Z"
+        },
+        {
+          "check": 76,
+          "data": 225,
+          "sector": "Z"
+        },
+        {
+          "check": 77,
+          "data": 74,
+          "sector": "Z"
+        },
+        {
+          "check": 78,
+          "data": 227,
+          "sector": "Z"
+        },
+        {
+          "check": 79,
+          "data": 187,
+          "sector": "Z"
+        },
+        {
+          "check": 80,
+          "data": 188,
+          "sector": "Z"
+        },
+        {
+          "check": 81,
+          "data": 218,
+          "sector": "Z"
+        },
+        {
+          "check": 82,
+          "data": 190,
+          "sector": "Z"
+        },
+        {
+          "check": 83,
+          "data": 191,
+          "sector": "Z"
+        },
+        {
+          "check": 84,
+          "data": 233,
+          "sector": "Z"
+        },
+        {
+          "check": 85,
+          "data": 94,
+          "sector": "Z"
+        },
+        {
+          "check": 86,
+          "data": 228,
+          "sector": "Z"
+        },
+        {
+          "check": 87,
+          "data": 236,
+          "sector": "Z"
+        },
+        {
+          "check": 88,
+          "data": 196,
+          "sector": "Z"
+        },
+        {
+          "check": 89,
+          "data": 231,
+          "sector": "Z"
+        },
+        {
+          "check": 90,
+          "data": 239,
+          "sector": "Z"
+        },
+        {
+          "check": 91,
+          "data": 199,
+          "sector": "Z"
+        },
+        {
+          "check": 92,
+          "data": 89,
+          "sector": "Z"
+        },
+        {
+          "check": 93,
+          "data": 69,
+          "sector": "Z"
+        },
+        {
+          "check": 94,
+          "data": 82,
+          "sector": "Z"
+        },
+        {
+          "check": 95,
+          "data": 71,
+          "sector": "Z"
+        },
+        {
+          "check": 96,
+          "data": 250,
+          "sector": "Z"
+        },
+        {
+          "check": 97,
+          "data": 73,
+          "sector": "Z"
+        },
+        {
+          "check": 98,
+          "data": 240,
+          "sector": "Z"
+        },
+        {
+          "check": 99,
+          "data": 248,
+          "sector": "Z"
+        },
+        {
+          "check": 100,
+          "data": 208,
+          "sector": "Z"
+        },
+        {
+          "check": 101,
+          "data": 209,
+          "sector": "Z"
+        },
+        {
+          "check": 102,
+          "data": 244,
+          "sector": "Z"
+        },
+        {
+          "check": 103,
+          "data": 211,
+          "sector": "Z"
+        },
+        {
+          "check": 104,
+          "data": 246,
+          "sector": "Z"
+        },
+        {
+          "check": 105,
+          "data": 93,
+          "sector": "Z"
+        },
+        {
+          "check": 106,
+          "data": 214,
+          "sector": "Z"
+        },
+        {
+          "check": 107,
+          "data": 83,
+          "sector": "Z"
+        },
+        {
+          "check": 108,
+          "data": 257,
+          "sector": "Z"
+        },
+        {
+          "check": 109,
+          "data": 217,
+          "sector": "Z"
+        },
+        {
+          "check": 110,
+          "data": 86,
+          "sector": "Z"
+        },
+        {
+          "check": 111,
+          "data": 260,
+          "sector": "Z"
+        },
+        {
+          "check": 112,
+          "data": 220,
+          "sector": "Z"
+        },
+        {
+          "check": 113,
+          "data": 255,
+          "sector": "Z"
+        },
+        {
+          "check": 114,
+          "data": 256,
+          "sector": "Z"
+        },
+        {
+          "check": 115,
+          "data": 91,
+          "sector": "Z"
+        },
+        {
+          "check": 116,
+          "data": 258,
+          "sector": "Z"
+        },
+        {
+          "check": 117,
+          "data": 254,
+          "sector": "Z"
+        },
+        {
+          "check": 118,
+          "data": 106,
+          "sector": "Z"
+        },
+        {
+          "check": 119,
+          "data": 261,
+          "sector": "Z"
+        },
+        {
+          "check": 120,
+          "data": 269,
+          "sector": "Z"
+        },
+        {
+          "check": 121,
+          "data": 229,
+          "sector": "Z"
+        },
+        {
+          "check": 122,
+          "data": 131,
+          "sector": "Z"
+        },
+        {
+          "check": 123,
+          "data": 265,
+          "sector": "Z"
+        },
+        {
+          "check": 124,
+          "data": 273,
+          "sector": "Z"
+        },
+        {
+          "check": 125,
+          "data": 101,
+          "sector": "Z"
+        },
+        {
+          "check": 126,
+          "data": 275,
+          "sector": "Z"
+        },
+        {
+          "check": 127,
+          "data": 235,
+          "sector": "Z"
+        },
+        {
+          "check": 128,
+          "data": 270,
+          "sector": "Z"
+        },
+        {
+          "check": 129,
+          "data": 105,
+          "sector": "Z"
+        },
+        {
+          "check": 130,
+          "data": 238,
+          "sector": "Z"
+        },
+        {
+          "check": 131,
+          "data": 119,
+          "sector": "Z"
+        },
+        {
+          "check": 132,
+          "data": 281,
+          "sector": "Z"
+        },
+        {
+          "check": 133,
+          "data": 241,
+          "sector": "Z"
+        },
+        {
+          "check": 134,
+          "data": 110,
+          "sector": "Z"
+        },
+        {
+          "check": 135,
+          "data": 277,
+          "sector": "Z"
+        },
+        {
+          "check": 136,
+          "data": 278,
+          "sector": "Z"
+        },
+        {
+          "check": 137,
+          "data": 279,
+          "sector": "Z"
+        },
+        {
+          "check": 138,
+          "data": 287,
+          "sector": "Z"
+        },
+        {
+          "check": 139,
+          "data": 247,
+          "sector": "Z"
+        },
+        {
+          "check": 140,
+          "data": 282,
+          "sector": "Z"
+        },
+        {
+          "check": 141,
+          "data": 129,
+          "sector": "Z"
+        },
+        {
+          "check": 142,
+          "data": 118,
+          "sector": "Z"
+        },
+        {
+          "check": 143,
+          "data": 251,
+          "sector": "Z"
+        }
+      ],
+      [
+        {
+          "check": 2,
+          "data": 149,
+          "sector": "X"
+        },
+        {
+          "check": 3,
+          "data": 39,
+          "sector": "X"
+        },
+        {
+          "check": 4,
+          "data": 172,
+          "sector": "X"
+        },
+        {
+          "check": 6,
+          "data": 174,
+          "sector": "X"
+        },
+        {
+          "check": 7,
+          "data": 9,
+          "sector": "X"
+        },
+        {
+          "check": 8,
+          "data": 155,
+          "sector": "X"
+        },
+        {
+          "check": 9,
+          "data": 45,
+          "sector": "X"
+        },
+        {
+          "check": 10,
+          "data": 5,
+          "sector": "X"
+        },
+        {
+          "check": 11,
+          "data": 179,
+          "sector": "X"
+        },
+        {
+          "check": 12,
+          "data": 14,
+          "sector": "X"
+        },
+        {
+          "check": 13,
+          "data": 20,
+          "sector": "X"
+        },
+        {
+          "check": 14,
+          "data": 182,
+          "sector": "X"
+        },
+        {
+          "check": 15,
+          "data": 17,
+          "sector": "X"
+        },
+        {
+          "check": 16,
+          "data": 163,
+          "sector": "X"
+        },
+        {
+          "check": 18,
+          "data": 186,
+          "sector": "X"
+        },
+        {
+          "check": 19,
+          "data": 187,
+          "sector": "X"
+        },
+        {
+          "check": 20,
+          "data": 167,
+          "sector": "X"
+        },
+        {
+          "check": 22,
+          "data": 178,
+          "sector": "X"
+        },
+        {
+          "check": 23,
+          "data": 158,
+          "sector": "X"
+        },
+        {
+          "check": 24,
+          "data": 60,
+          "sector": "X"
+        },
+        {
+          "check": 26,
+          "data": 28,
+          "sector": "X"
+        },
+        {
+          "check": 27,
+          "data": 63,
+          "sector": "X"
+        },
+        {
+          "check": 28,
+          "data": 175,
+          "sector": "X"
+        },
+        {
+          "check": 29,
+          "data": 185,
+          "sector": "X"
+        },
+        {
+          "check": 30,
+          "data": 198,
+          "sector": "X"
+        },
+        {
+          "check": 31,
+          "data": 199,
+          "sector": "X"
+        },
+        {
+          "check": 32,
+          "data": 200,
+          "sector": "X"
+        },
+        {
+          "check": 33,
+          "data": 168,
+          "sector": "X"
+        },
+        {
+          "check": 35,
+          "data": 25,
+          "sector": "X"
+        },
+        {
+          "check": 36,
+          "data": 183,
+          "sector": "X"
+        },
+        {
+          "check": 38,
+          "data": 206,
+          "sector": "X"
+        },
+        {
+          "check": 39,
+          "data": 41,
+          "sector": "X"
+        },
+        {
+          "check": 41,
+          "data": 209,
+          "sector": "X"
+        },
+        {
+          "check": 43,
+          "data": 211,
+          "sector": "X"
+        },
+        {
+          "check": 44,
+          "data": 46,
+          "sector": "X"
+        },
+        {
+          "check": 45,
+          "data": 201,
+          "sector": "X"
+        },
+        {
+          "check": 46,
+          "data": 82,
+          "sector": "X"
+        },
+        {
+          "check": 47,
+          "data": 215,
+          "sector": "X"
+        },
+        {
+          "check": 48,
+          "data": 195,
+          "sector": "X"
+        },
+        {
+          "check": 49,
+          "data": 196,
+          "sector": "X"
+        },
+        {
+          "check": 50,
+          "data": 218,
+          "sector": "X"
+        },
+        {
+          "check": 51,
+          "data": 87,
+          "sector": "X"
+        },
+        {
+          "check": 52,
+          "data": 59,
+          "sector": "X"
+        },
+        {
+          "check": 54,
+          "data": 56,
+          "sector": "X"
+        },
+        {
+          "check": 55,
+          "data": 91,
+          "sector": "X"
+        },
+        {
+          "check": 57,
+          "data": 192,
+          "sector": "X"
+        },
+        {
+          "check": 58,
+          "data": 226,
+          "sector": "X"
+        },
+        {
+          "check": 59,
+          "data": 194,
+          "sector": "X"
+        },
+        {
+          "check": 60,
+          "data": 207,
+          "sector": "X"
+        },
+        {
+          "check": 61,
+          "data": 217,
+          "sector": "X"
+        },
+        {
+          "check": 63,
+          "data": 219,
+          "sector": "X"
+        },
+        {
+          "check": 64,
+          "data": 71,
+          "sector": "X"
+        },
+        {
+          "check": 65,
+          "data": 233,
+          "sector": "X"
+        },
+        {
+          "check": 66,
+          "data": 234,
+          "sector": "X"
+        },
+        {
+          "check": 67,
+          "data": 62,
+          "sector": "X"
+        },
+        {
+          "check": 69,
+          "data": 204,
+          "sector": "X"
+        },
+        {
+          "check": 70,
+          "data": 65,
+          "sector": "X"
+        },
+        {
+          "check": 71,
+          "data": 239,
+          "sector": "X"
+        },
+        {
+          "check": 72,
+          "data": 228,
+          "sector": "X"
+        },
+        {
+          "check": 73,
+          "data": 241,
+          "sector": "X"
+        },
+        {
+          "check": 75,
+          "data": 77,
+          "sector": "X"
+        },
+        {
+          "check": 76,
+          "data": 223,
+          "sector": "X"
+        },
+        {
+          "check": 77,
+          "data": 224,
+          "sector": "X"
+        },
+        {
+          "check": 78,
+          "data": 114,
+          "sector": "X"
+        },
+        {
+          "check": 79,
+          "data": 235,
+          "sector": "X"
+        },
+        {
+          "check": 80,
+          "data": 227,
+          "sector": "X"
+        },
+        {
+          "check": 81,
+          "data": 216,
+          "sector": "X"
+        },
+        {
+          "check": 82,
+          "data": 118,
+          "sector": "X"
+        },
+        {
+          "check": 83,
+          "data": 73,
+          "sector": "X"
+        },
+        {
+          "check": 88,
+          "data": 244,
+          "sector": "X"
+        },
+        {
+          "check": 89,
+          "data": 236,
+          "sector": "X"
+        },
+        {
+          "check": 90,
+          "data": 237,
+          "sector": "X"
+        },
+        {
+          "check": 91,
+          "data": 259,
+          "sector": "X"
+        },
+        {
+          "check": 92,
+          "data": 248,
+          "sector": "X"
+        },
+        {
+          "check": 93,
+          "data": 249,
+          "sector": "X"
+        },
+        {
+          "check": 94,
+          "data": 229,
+          "sector": "X"
+        },
+        {
+          "check": 95,
+          "data": 263,
+          "sector": "X"
+        },
+        {
+          "check": 96,
+          "data": 243,
+          "sector": "X"
+        },
+        {
+          "check": 97,
+          "data": 265,
+          "sector": "X"
+        },
+        {
+          "check": 98,
+          "data": 245,
+          "sector": "X"
+        },
+        {
+          "check": 99,
+          "data": 246,
+          "sector": "X"
+        },
+        {
+          "check": 100,
+          "data": 247,
+          "sector": "X"
+        },
+        {
+          "check": 102,
+          "data": 258,
+          "sector": "X"
+        },
+        {
+          "check": 103,
+          "data": 105,
+          "sector": "X"
+        },
+        {
+          "check": 104,
+          "data": 140,
+          "sector": "X"
+        },
+        {
+          "check": 105,
+          "data": 261,
+          "sector": "X"
+        },
+        {
+          "check": 106,
+          "data": 142,
+          "sector": "X"
+        },
+        {
+          "check": 107,
+          "data": 275,
+          "sector": "X"
+        },
+        {
+          "check": 109,
+          "data": 256,
+          "sector": "X"
+        },
+        {
+          "check": 110,
+          "data": 257,
+          "sector": "X"
+        },
+        {
+          "check": 111,
+          "data": 3,
+          "sector": "X"
+        },
+        {
+          "check": 112,
+          "data": 4,
+          "sector": "X"
+        },
+        {
+          "check": 113,
+          "data": 269,
+          "sector": "X"
+        },
+        {
+          "check": 114,
+          "data": 270,
+          "sector": "X"
+        },
+        {
+          "check": 115,
+          "data": 283,
+          "sector": "X"
+        },
+        {
+          "check": 116,
+          "data": 284,
+          "sector": "X"
+        },
+        {
+          "check": 117,
+          "data": 119,
+          "sector": "X"
+        },
+        {
+          "check": 118,
+          "data": 274,
+          "sector": "X"
+        },
+        {
+          "check": 119,
+          "data": 254,
+          "sector": "X"
+        },
+        {
+          "check": 120,
+          "data": 144,
+          "sector": "X"
+        },
+        {
+          "check": 121,
+          "data": 13,
+          "sector": "X"
+        },
+        {
+          "check": 122,
+          "data": 129,
+          "sector": "X"
+        },
+        {
+          "check": 123,
+          "data": 279,
+          "sector": "X"
+        },
+        {
+          "check": 124,
+          "data": 131,
+          "sector": "X"
+        },
+        {
+          "check": 125,
+          "data": 127,
+          "sector": "X"
+        },
+        {
+          "check": 126,
+          "data": 150,
+          "sector": "X"
+        },
+        {
+          "check": 128,
+          "data": 152,
+          "sector": "X"
+        },
+        {
+          "check": 129,
+          "data": 153,
+          "sector": "X"
+        },
+        {
+          "check": 130,
+          "data": 154,
+          "sector": "X"
+        },
+        {
+          "check": 133,
+          "data": 157,
+          "sector": "X"
+        },
+        {
+          "check": 134,
+          "data": 146,
+          "sector": "X"
+        },
+        {
+          "check": 135,
+          "data": 159,
+          "sector": "X"
+        },
+        {
+          "check": 136,
+          "data": 143,
+          "sector": "X"
+        },
+        {
+          "check": 137,
+          "data": 132,
+          "sector": "X"
+        },
+        {
+          "check": 138,
+          "data": 30,
+          "sector": "X"
+        },
+        {
+          "check": 140,
+          "data": 287,
+          "sector": "X"
+        },
+        {
+          "check": 141,
+          "data": 165,
+          "sector": "X"
+        },
+        {
+          "check": 0,
+          "data": 120,
+          "sector": "Z"
+        },
+        {
+          "check": 1,
+          "data": 133,
+          "sector": "Z"
+        },
+        {
+          "check": 2,
+          "data": 134,
+          "sector": "Z"
+        },
+        {
+          "check": 3,
+          "data": 135,
+          "sector": "Z"
+        },
+        {
+          "check": 4,
+          "data": 136,
+          "sector": "Z"
+        },
+        {
+          "check": 5,
+          "data": 137,
+          "sector": "Z"
+        },
+        {
+          "check": 6,
+          "data": 148,
+          "sector": "Z"
+        },
+        {
+          "check": 7,
+          "data": 139,
+          "sector": "Z"
+        },
+        {
+          "check": 10,
+          "data": 147,
+          "sector": "Z"
+        },
+        {
+          "check": 11,
+          "data": 8,
+          "sector": "Z"
+        },
+        {
+          "check": 12,
+          "data": 0,
+          "sector": "Z"
+        },
+        {
+          "check": 13,
+          "data": 1,
+          "sector": "Z"
+        },
+        {
+          "check": 14,
+          "data": 156,
+          "sector": "Z"
+        },
+        {
+          "check": 15,
+          "data": 164,
+          "sector": "Z"
+        },
+        {
+          "check": 18,
+          "data": 138,
+          "sector": "Z"
+        },
+        {
+          "check": 19,
+          "data": 7,
+          "sector": "Z"
+        },
+        {
+          "check": 20,
+          "data": 162,
+          "sector": "Z"
+        },
+        {
+          "check": 21,
+          "data": 273,
+          "sector": "Z"
+        },
+        {
+          "check": 23,
+          "data": 11,
+          "sector": "Z"
+        },
+        {
+          "check": 24,
+          "data": 12,
+          "sector": "Z"
+        },
+        {
+          "check": 26,
+          "data": 278,
+          "sector": "Z"
+        },
+        {
+          "check": 27,
+          "data": 176,
+          "sector": "Z"
+        },
+        {
+          "check": 28,
+          "data": 16,
+          "sector": "Z"
+        },
+        {
+          "check": 29,
+          "data": 281,
+          "sector": "Z"
+        },
+        {
+          "check": 30,
+          "data": 27,
+          "sector": "Z"
+        },
+        {
+          "check": 31,
+          "data": 19,
+          "sector": "Z"
+        },
+        {
+          "check": 33,
+          "data": 21,
+          "sector": "Z"
+        },
+        {
+          "check": 34,
+          "data": 22,
+          "sector": "Z"
+        },
+        {
+          "check": 35,
+          "data": 177,
+          "sector": "Z"
+        },
+        {
+          "check": 38,
+          "data": 26,
+          "sector": "Z"
+        },
+        {
+          "check": 39,
+          "data": 188,
+          "sector": "Z"
+        },
+        {
+          "check": 40,
+          "data": 189,
+          "sector": "Z"
+        },
+        {
+          "check": 42,
+          "data": 18,
+          "sector": "Z"
+        },
+        {
+          "check": 43,
+          "data": 151,
+          "sector": "Z"
+        },
+        {
+          "check": 44,
+          "data": 32,
+          "sector": "Z"
+        },
+        {
+          "check": 45,
+          "data": 42,
+          "sector": "Z"
+        },
+        {
+          "check": 48,
+          "data": 36,
+          "sector": "Z"
+        },
+        {
+          "check": 49,
+          "data": 58,
+          "sector": "Z"
+        },
+        {
+          "check": 51,
+          "data": 48,
+          "sector": "Z"
+        },
+        {
+          "check": 52,
+          "data": 160,
+          "sector": "Z"
+        },
+        {
+          "check": 53,
+          "data": 161,
+          "sector": "Z"
+        },
+        {
+          "check": 54,
+          "data": 203,
+          "sector": "Z"
+        },
+        {
+          "check": 55,
+          "data": 31,
+          "sector": "Z"
+        },
+        {
+          "check": 56,
+          "data": 44,
+          "sector": "Z"
+        },
+        {
+          "check": 58,
+          "data": 166,
+          "sector": "Z"
+        },
+        {
+          "check": 59,
+          "data": 35,
+          "sector": "Z"
+        },
+        {
+          "check": 60,
+          "data": 214,
+          "sector": "Z"
+        },
+        {
+          "check": 61,
+          "data": 37,
+          "sector": "Z"
+        },
+        {
+          "check": 62,
+          "data": 170,
+          "sector": "Z"
+        },
+        {
+          "check": 63,
+          "data": 205,
+          "sector": "Z"
+        },
+        {
+          "check": 64,
+          "data": 61,
+          "sector": "Z"
+        },
+        {
+          "check": 65,
+          "data": 173,
+          "sector": "Z"
+        },
+        {
+          "check": 66,
+          "data": 208,
+          "sector": "Z"
+        },
+        {
+          "check": 67,
+          "data": 55,
+          "sector": "Z"
+        },
+        {
+          "check": 68,
+          "data": 210,
+          "sector": "Z"
+        },
+        {
+          "check": 69,
+          "data": 66,
+          "sector": "Z"
+        },
+        {
+          "check": 71,
+          "data": 213,
+          "sector": "Z"
+        },
+        {
+          "check": 72,
+          "data": 81,
+          "sector": "Z"
+        },
+        {
+          "check": 73,
+          "data": 181,
+          "sector": "Z"
+        },
+        {
+          "check": 74,
+          "data": 50,
+          "sector": "Z"
+        },
+        {
+          "check": 75,
+          "data": 51,
+          "sector": "Z"
+        },
+        {
+          "check": 76,
+          "data": 64,
+          "sector": "Z"
+        },
+        {
+          "check": 77,
+          "data": 53,
+          "sector": "Z"
+        },
+        {
+          "check": 78,
+          "data": 54,
+          "sector": "Z"
+        },
+        {
+          "check": 79,
+          "data": 67,
+          "sector": "Z"
+        },
+        {
+          "check": 80,
+          "data": 222,
+          "sector": "Z"
+        },
+        {
+          "check": 81,
+          "data": 69,
+          "sector": "Z"
+        },
+        {
+          "check": 82,
+          "data": 70,
+          "sector": "Z"
+        },
+        {
+          "check": 83,
+          "data": 225,
+          "sector": "Z"
+        },
+        {
+          "check": 84,
+          "data": 238,
+          "sector": "Z"
+        },
+        {
+          "check": 85,
+          "data": 193,
+          "sector": "Z"
+        },
+        {
+          "check": 87,
+          "data": 75,
+          "sector": "Z"
+        },
+        {
+          "check": 89,
+          "data": 197,
+          "sector": "Z"
+        },
+        {
+          "check": 90,
+          "data": 232,
+          "sector": "Z"
+        },
+        {
+          "check": 92,
+          "data": 80,
+          "sector": "Z"
+        },
+        {
+          "check": 93,
+          "data": 90,
+          "sector": "Z"
+        },
+        {
+          "check": 95,
+          "data": 83,
+          "sector": "Z"
+        },
+        {
+          "check": 96,
+          "data": 84,
+          "sector": "Z"
+        },
+        {
+          "check": 97,
+          "data": 85,
+          "sector": "Z"
+        },
+        {
+          "check": 98,
+          "data": 86,
+          "sector": "Z"
+        },
+        {
+          "check": 100,
+          "data": 76,
+          "sector": "Z"
+        },
+        {
+          "check": 101,
+          "data": 250,
+          "sector": "Z"
+        },
+        {
+          "check": 102,
+          "data": 78,
+          "sector": "Z"
+        },
+        {
+          "check": 103,
+          "data": 240,
+          "sector": "Z"
+        },
+        {
+          "check": 104,
+          "data": 92,
+          "sector": "Z"
+        },
+        {
+          "check": 105,
+          "data": 242,
+          "sector": "Z"
+        },
+        {
+          "check": 106,
+          "data": 94,
+          "sector": "Z"
+        },
+        {
+          "check": 107,
+          "data": 104,
+          "sector": "Z"
+        },
+        {
+          "check": 108,
+          "data": 262,
+          "sector": "Z"
+        },
+        {
+          "check": 110,
+          "data": 252,
+          "sector": "Z"
+        },
+        {
+          "check": 111,
+          "data": 99,
+          "sector": "Z"
+        },
+        {
+          "check": 112,
+          "data": 88,
+          "sector": "Z"
+        },
+        {
+          "check": 113,
+          "data": 110,
+          "sector": "Z"
+        },
+        {
+          "check": 116,
+          "data": 113,
+          "sector": "Z"
+        },
+        {
+          "check": 117,
+          "data": 93,
+          "sector": "Z"
+        },
+        {
+          "check": 118,
+          "data": 255,
+          "sector": "Z"
+        },
+        {
+          "check": 119,
+          "data": 95,
+          "sector": "Z"
+        },
+        {
+          "check": 120,
+          "data": 96,
+          "sector": "Z"
+        },
+        {
+          "check": 121,
+          "data": 109,
+          "sector": "Z"
+        },
+        {
+          "check": 122,
+          "data": 98,
+          "sector": "Z"
+        },
+        {
+          "check": 124,
+          "data": 100,
+          "sector": "Z"
+        },
+        {
+          "check": 125,
+          "data": 267,
+          "sector": "Z"
+        },
+        {
+          "check": 126,
+          "data": 123,
+          "sector": "Z"
+        },
+        {
+          "check": 127,
+          "data": 264,
+          "sector": "Z"
+        },
+        {
+          "check": 128,
+          "data": 125,
+          "sector": "Z"
+        },
+        {
+          "check": 129,
+          "data": 266,
+          "sector": "Z"
+        },
+        {
+          "check": 130,
+          "data": 106,
+          "sector": "Z"
+        },
+        {
+          "check": 131,
+          "data": 268,
+          "sector": "Z"
+        },
+        {
+          "check": 132,
+          "data": 108,
+          "sector": "Z"
+        },
+        {
+          "check": 133,
+          "data": 121,
+          "sector": "Z"
+        },
+        {
+          "check": 134,
+          "data": 122,
+          "sector": "Z"
+        },
+        {
+          "check": 135,
+          "data": 111,
+          "sector": "Z"
+        },
+        {
+          "check": 136,
+          "data": 124,
+          "sector": "Z"
+        },
+        {
+          "check": 138,
+          "data": 126,
+          "sector": "Z"
+        },
+        {
+          "check": 139,
+          "data": 276,
+          "sector": "Z"
+        },
+        {
+          "check": 140,
+          "data": 128,
+          "sector": "Z"
+        },
+        {
+          "check": 141,
+          "data": 117,
+          "sector": "Z"
+        },
+        {
+          "check": 142,
+          "data": 130,
+          "sector": "Z"
+        },
+        {
+          "check": 143,
+          "data": 285,
+          "sector": "Z"
+        }
+      ],
+      [
+        {
+          "check": 0,
+          "data": 147,
+          "sector": "X"
+        },
+        {
+          "check": 1,
+          "data": 8,
+          "sector": "X"
+        },
+        {
+          "check": 2,
+          "data": 158,
+          "sector": "X"
+        },
+        {
+          "check": 3,
+          "data": 159,
+          "sector": "X"
+        },
+        {
+          "check": 5,
+          "data": 152,
+          "sector": "X"
+        },
+        {
+          "check": 7,
+          "data": 2,
+          "sector": "X"
+        },
+        {
+          "check": 9,
+          "data": 177,
+          "sector": "X"
+        },
+        {
+          "check": 10,
+          "data": 166,
+          "sector": "X"
+        },
+        {
+          "check": 11,
+          "data": 1,
+          "sector": "X"
+        },
+        {
+          "check": 12,
+          "data": 168,
+          "sector": "X"
+        },
+        {
+          "check": 13,
+          "data": 160,
+          "sector": "X"
+        },
+        {
+          "check": 14,
+          "data": 16,
+          "sector": "X"
+        },
+        {
+          "check": 15,
+          "data": 162,
+          "sector": "X"
+        },
+        {
+          "check": 17,
+          "data": 164,
+          "sector": "X"
+        },
+        {
+          "check": 18,
+          "data": 54,
+          "sector": "X"
+        },
+        {
+          "check": 20,
+          "data": 22,
+          "sector": "X"
+        },
+        {
+          "check": 21,
+          "data": 156,
+          "sector": "X"
+        },
+        {
+          "check": 23,
+          "data": 179,
+          "sector": "X"
+        },
+        {
+          "check": 24,
+          "data": 171,
+          "sector": "X"
+        },
+        {
+          "check": 25,
+          "data": 32,
+          "sector": "X"
+        },
+        {
+          "check": 26,
+          "data": 173,
+          "sector": "X"
+        },
+        {
+          "check": 27,
+          "data": 183,
+          "sector": "X"
+        },
+        {
+          "check": 29,
+          "data": 176,
+          "sector": "X"
+        },
+        {
+          "check": 30,
+          "data": 66,
+          "sector": "X"
+        },
+        {
+          "check": 31,
+          "data": 178,
+          "sector": "X"
+        },
+        {
+          "check": 33,
+          "data": 35,
+          "sector": "X"
+        },
+        {
+          "check": 34,
+          "data": 29,
+          "sector": "X"
+        },
+        {
+          "check": 35,
+          "data": 170,
+          "sector": "X"
+        },
+        {
+          "check": 36,
+          "data": 192,
+          "sector": "X"
+        },
+        {
+          "check": 37,
+          "data": 184,
+          "sector": "X"
+        },
+        {
+          "check": 38,
+          "data": 185,
+          "sector": "X"
+        },
+        {
+          "check": 39,
+          "data": 75,
+          "sector": "X"
+        },
+        {
+          "check": 40,
+          "data": 196,
+          "sector": "X"
+        },
+        {
+          "check": 41,
+          "data": 188,
+          "sector": "X"
+        },
+        {
+          "check": 42,
+          "data": 78,
+          "sector": "X"
+        },
+        {
+          "check": 43,
+          "data": 190,
+          "sector": "X"
+        },
+        {
+          "check": 44,
+          "data": 39,
+          "sector": "X"
+        },
+        {
+          "check": 45,
+          "data": 180,
+          "sector": "X"
+        },
+        {
+          "check": 46,
+          "data": 181,
+          "sector": "X"
+        },
+        {
+          "check": 48,
+          "data": 84,
+          "sector": "X"
+        },
+        {
+          "check": 49,
+          "data": 56,
+          "sector": "X"
+        },
+        {
+          "check": 50,
+          "data": 197,
+          "sector": "X"
+        },
+        {
+          "check": 51,
+          "data": 198,
+          "sector": "X"
+        },
+        {
+          "check": 53,
+          "data": 55,
+          "sector": "X"
+        },
+        {
+          "check": 54,
+          "data": 210,
+          "sector": "X"
+        },
+        {
+          "check": 55,
+          "data": 50,
+          "sector": "X"
+        },
+        {
+          "check": 56,
+          "data": 203,
+          "sector": "X"
+        },
+        {
+          "check": 57,
+          "data": 213,
+          "sector": "X"
+        },
+        {
+          "check": 59,
+          "data": 49,
+          "sector": "X"
+        },
+        {
+          "check": 60,
+          "data": 228,
+          "sector": "X"
+        },
+        {
+          "check": 61,
+          "data": 208,
+          "sector": "X"
+        },
+        {
+          "check": 62,
+          "data": 209,
+          "sector": "X"
+        },
+        {
+          "check": 64,
+          "data": 211,
+          "sector": "X"
+        },
+        {
+          "check": 65,
+          "data": 67,
+          "sector": "X"
+        },
+        {
+          "check": 67,
+          "data": 235,
+          "sector": "X"
+        },
+        {
+          "check": 68,
+          "data": 215,
+          "sector": "X"
+        },
+        {
+          "check": 69,
+          "data": 71,
+          "sector": "X"
+        },
+        {
+          "check": 71,
+          "data": 227,
+          "sector": "X"
+        },
+        {
+          "check": 73,
+          "data": 220,
+          "sector": "X"
+        },
+        {
+          "check": 74,
+          "data": 76,
+          "sector": "X"
+        },
+        {
+          "check": 75,
+          "data": 111,
+          "sector": "X"
+        },
+        {
+          "check": 78,
+          "data": 246,
+          "sector": "X"
+        },
+        {
+          "check": 79,
+          "data": 247,
+          "sector": "X"
+        },
+        {
+          "check": 81,
+          "data": 83,
+          "sector": "X"
+        },
+        {
+          "check": 82,
+          "data": 250,
+          "sector": "X"
+        },
+        {
+          "check": 84,
+          "data": 231,
+          "sector": "X"
+        },
+        {
+          "check": 85,
+          "data": 92,
+          "sector": "X"
+        },
+        {
+          "check": 86,
+          "data": 233,
+          "sector": "X"
+        },
+        {
+          "check": 87,
+          "data": 123,
+          "sector": "X"
+        },
+        {
+          "check": 88,
+          "data": 95,
+          "sector": "X"
+        },
+        {
+          "check": 89,
+          "data": 91,
+          "sector": "X"
+        },
+        {
+          "check": 90,
+          "data": 126,
+          "sector": "X"
+        },
+        {
+          "check": 91,
+          "data": 86,
+          "sector": "X"
+        },
+        {
+          "check": 92,
+          "data": 94,
+          "sector": "X"
+        },
+        {
+          "check": 93,
+          "data": 129,
+          "sector": "X"
+        },
+        {
+          "check": 94,
+          "data": 89,
+          "sector": "X"
+        },
+        {
+          "check": 95,
+          "data": 131,
+          "sector": "X"
+        },
+        {
+          "check": 96,
+          "data": 132,
+          "sector": "X"
+        },
+        {
+          "check": 100,
+          "data": 107,
+          "sector": "X"
+        },
+        {
+          "check": 101,
+          "data": 103,
+          "sector": "X"
+        },
+        {
+          "check": 103,
+          "data": 98,
+          "sector": "X"
+        },
+        {
+          "check": 104,
+          "data": 251,
+          "sector": "X"
+        },
+        {
+          "check": 105,
+          "data": 141,
+          "sector": "X"
+        },
+        {
+          "check": 106,
+          "data": 101,
+          "sector": "X"
+        },
+        {
+          "check": 107,
+          "data": 242,
+          "sector": "X"
+        },
+        {
+          "check": 108,
+          "data": 264,
+          "sector": "X"
+        },
+        {
+          "check": 109,
+          "data": 116,
+          "sector": "X"
+        },
+        {
+          "check": 110,
+          "data": 112,
+          "sector": "X"
+        },
+        {
+          "check": 111,
+          "data": 267,
+          "sector": "X"
+        },
+        {
+          "check": 112,
+          "data": 259,
+          "sector": "X"
+        },
+        {
+          "check": 113,
+          "data": 260,
+          "sector": "X"
+        },
+        {
+          "check": 114,
+          "data": 261,
+          "sector": "X"
+        },
+        {
+          "check": 115,
+          "data": 110,
+          "sector": "X"
+        },
+        {
+          "check": 117,
+          "data": 273,
+          "sector": "X"
+        },
+        {
+          "check": 118,
+          "data": 253,
+          "sector": "X"
+        },
+        {
+          "check": 119,
+          "data": 109,
+          "sector": "X"
+        },
+        {
+          "check": 121,
+          "data": 268,
+          "sector": "X"
+        },
+        {
+          "check": 122,
+          "data": 146,
+          "sector": "X"
+        },
+        {
+          "check": 126,
+          "data": 18,
+          "sector": "X"
+        },
+        {
+          "check": 127,
+          "data": 151,
+          "sector": "X"
+        },
+        {
+          "check": 129,
+          "data": 124,
+          "sector": "X"
+        },
+        {
+          "check": 130,
+          "data": 125,
+          "sector": "X"
+        },
+        {
+          "check": 131,
+          "data": 266,
+          "sector": "X"
+        },
+        {
+          "check": 132,
+          "data": 24,
+          "sector": "X"
+        },
+        {
+          "check": 133,
+          "data": 280,
+          "sector": "X"
+        },
+        {
+          "check": 134,
+          "data": 136,
+          "sector": "X"
+        },
+        {
+          "check": 135,
+          "data": 282,
+          "sector": "X"
+        },
+        {
+          "check": 136,
+          "data": 283,
+          "sector": "X"
+        },
+        {
+          "check": 137,
+          "data": 139,
+          "sector": "X"
+        },
+        {
+          "check": 139,
+          "data": 286,
+          "sector": "X"
+        },
+        {
+          "check": 140,
+          "data": 142,
+          "sector": "X"
+        },
+        {
+          "check": 141,
+          "data": 33,
+          "sector": "X"
+        },
+        {
+          "check": 142,
+          "data": 277,
+          "sector": "X"
+        },
+        {
+          "check": 143,
+          "data": 133,
+          "sector": "X"
+        },
+        {
+          "check": 0,
+          "data": 154,
+          "sector": "Z"
+        },
+        {
+          "check": 1,
+          "data": 121,
+          "sector": "Z"
+        },
+        {
+          "check": 3,
+          "data": 145,
+          "sector": "Z"
+        },
+        {
+          "check": 4,
+          "data": 256,
+          "sector": "Z"
+        },
+        {
+          "check": 5,
+          "data": 257,
+          "sector": "Z"
+        },
+        {
+          "check": 6,
+          "data": 138,
+          "sector": "Z"
+        },
+        {
+          "check": 7,
+          "data": 144,
+          "sector": "Z"
+        },
+        {
+          "check": 8,
+          "data": 140,
+          "sector": "Z"
+        },
+        {
+          "check": 9,
+          "data": 6,
+          "sector": "Z"
+        },
+        {
+          "check": 10,
+          "data": 130,
+          "sector": "Z"
+        },
+        {
+          "check": 11,
+          "data": 143,
+          "sector": "Z"
+        },
+        {
+          "check": 13,
+          "data": 265,
+          "sector": "Z"
+        },
+        {
+          "check": 14,
+          "data": 134,
+          "sector": "Z"
+        },
+        {
+          "check": 15,
+          "data": 135,
+          "sector": "Z"
+        },
+        {
+          "check": 16,
+          "data": 165,
+          "sector": "Z"
+        },
+        {
+          "check": 17,
+          "data": 14,
+          "sector": "Z"
+        },
+        {
+          "check": 18,
+          "data": 167,
+          "sector": "Z"
+        },
+        {
+          "check": 19,
+          "data": 271,
+          "sector": "Z"
+        },
+        {
+          "check": 22,
+          "data": 19,
+          "sector": "Z"
+        },
+        {
+          "check": 23,
+          "data": 275,
+          "sector": "Z"
+        },
+        {
+          "check": 24,
+          "data": 0,
+          "sector": "Z"
+        },
+        {
+          "check": 25,
+          "data": 13,
+          "sector": "Z"
+        },
+        {
+          "check": 27,
+          "data": 15,
+          "sector": "Z"
+        },
+        {
+          "check": 28,
+          "data": 4,
+          "sector": "Z"
+        },
+        {
+          "check": 29,
+          "data": 5,
+          "sector": "Z"
+        },
+        {
+          "check": 32,
+          "data": 174,
+          "sector": "Z"
+        },
+        {
+          "check": 33,
+          "data": 175,
+          "sector": "Z"
+        },
+        {
+          "check": 34,
+          "data": 10,
+          "sector": "Z"
+        },
+        {
+          "check": 35,
+          "data": 287,
+          "sector": "Z"
+        },
+        {
+          "check": 36,
+          "data": 12,
+          "sector": "Z"
+        },
+        {
+          "check": 37,
+          "data": 186,
+          "sector": "Z"
+        },
+        {
+          "check": 39,
+          "data": 27,
+          "sector": "Z"
+        },
+        {
+          "check": 40,
+          "data": 148,
+          "sector": "Z"
+        },
+        {
+          "check": 41,
+          "data": 17,
+          "sector": "Z"
+        },
+        {
+          "check": 42,
+          "data": 191,
+          "sector": "Z"
+        },
+        {
+          "check": 43,
+          "data": 31,
+          "sector": "Z"
+        },
+        {
+          "check": 45,
+          "data": 187,
+          "sector": "Z"
+        },
+        {
+          "check": 46,
+          "data": 34,
+          "sector": "Z"
+        },
+        {
+          "check": 47,
+          "data": 23,
+          "sector": "Z"
+        },
+        {
+          "check": 48,
+          "data": 202,
+          "sector": "Z"
+        },
+        {
+          "check": 49,
+          "data": 37,
+          "sector": "Z"
+        },
+        {
+          "check": 50,
+          "data": 26,
+          "sector": "Z"
+        },
+        {
+          "check": 51,
+          "data": 193,
+          "sector": "Z"
+        },
+        {
+          "check": 52,
+          "data": 40,
+          "sector": "Z"
+        },
+        {
+          "check": 54,
+          "data": 42,
+          "sector": "Z"
+        },
+        {
+          "check": 55,
+          "data": 163,
+          "sector": "Z"
+        },
+        {
+          "check": 57,
+          "data": 199,
+          "sector": "Z"
+        },
+        {
+          "check": 58,
+          "data": 195,
+          "sector": "Z"
+        },
+        {
+          "check": 60,
+          "data": 48,
+          "sector": "Z"
+        },
+        {
+          "check": 61,
+          "data": 169,
+          "sector": "Z"
+        },
+        {
+          "check": 62,
+          "data": 38,
+          "sector": "Z"
+        },
+        {
+          "check": 63,
+          "data": 51,
+          "sector": "Z"
+        },
+        {
+          "check": 64,
+          "data": 172,
+          "sector": "Z"
+        },
+        {
+          "check": 65,
+          "data": 41,
+          "sector": "Z"
+        },
+        {
+          "check": 67,
+          "data": 43,
+          "sector": "Z"
+        },
+        {
+          "check": 68,
+          "data": 44,
+          "sector": "Z"
+        },
+        {
+          "check": 69,
+          "data": 57,
+          "sector": "Z"
+        },
+        {
+          "check": 70,
+          "data": 207,
+          "sector": "Z"
+        },
+        {
+          "check": 71,
+          "data": 47,
+          "sector": "Z"
+        },
+        {
+          "check": 72,
+          "data": 226,
+          "sector": "Z"
+        },
+        {
+          "check": 73,
+          "data": 61,
+          "sector": "Z"
+        },
+        {
+          "check": 74,
+          "data": 182,
+          "sector": "Z"
+        },
+        {
+          "check": 75,
+          "data": 217,
+          "sector": "Z"
+        },
+        {
+          "check": 76,
+          "data": 52,
+          "sector": "Z"
+        },
+        {
+          "check": 77,
+          "data": 219,
+          "sector": "Z"
+        },
+        {
+          "check": 79,
+          "data": 216,
+          "sector": "Z"
+        },
+        {
+          "check": 80,
+          "data": 68,
+          "sector": "Z"
+        },
+        {
+          "check": 81,
+          "data": 223,
+          "sector": "Z"
+        },
+        {
+          "check": 82,
+          "data": 58,
+          "sector": "Z"
+        },
+        {
+          "check": 83,
+          "data": 59,
+          "sector": "Z"
+        },
+        {
+          "check": 84,
+          "data": 72,
+          "sector": "Z"
+        },
+        {
+          "check": 85,
+          "data": 234,
+          "sector": "Z"
+        },
+        {
+          "check": 86,
+          "data": 194,
+          "sector": "Z"
+        },
+        {
+          "check": 87,
+          "data": 229,
+          "sector": "Z"
+        },
+        {
+          "check": 88,
+          "data": 64,
+          "sector": "Z"
+        },
+        {
+          "check": 89,
+          "data": 65,
+          "sector": "Z"
+        },
+        {
+          "check": 91,
+          "data": 79,
+          "sector": "Z"
+        },
+        {
+          "check": 92,
+          "data": 200,
+          "sector": "Z"
+        },
+        {
+          "check": 93,
+          "data": 230,
+          "sector": "Z"
+        },
+        {
+          "check": 94,
+          "data": 70,
+          "sector": "Z"
+        },
+        {
+          "check": 96,
+          "data": 245,
+          "sector": "Z"
+        },
+        {
+          "check": 97,
+          "data": 205,
+          "sector": "Z"
+        },
+        {
+          "check": 98,
+          "data": 74,
+          "sector": "Z"
+        },
+        {
+          "check": 99,
+          "data": 241,
+          "sector": "Z"
+        },
+        {
+          "check": 100,
+          "data": 88,
+          "sector": "Z"
+        },
+        {
+          "check": 102,
+          "data": 99,
+          "sector": "Z"
+        },
+        {
+          "check": 104,
+          "data": 212,
+          "sector": "Z"
+        },
+        {
+          "check": 105,
+          "data": 81,
+          "sector": "Z"
+        },
+        {
+          "check": 106,
+          "data": 82,
+          "sector": "Z"
+        },
+        {
+          "check": 108,
+          "data": 96,
+          "sector": "Z"
+        },
+        {
+          "check": 109,
+          "data": 85,
+          "sector": "Z"
+        },
+        {
+          "check": 110,
+          "data": 218,
+          "sector": "Z"
+        },
+        {
+          "check": 111,
+          "data": 87,
+          "sector": "Z"
+        },
+        {
+          "check": 112,
+          "data": 100,
+          "sector": "Z"
+        },
+        {
+          "check": 113,
+          "data": 221,
+          "sector": "Z"
+        },
+        {
+          "check": 114,
+          "data": 102,
+          "sector": "Z"
+        },
+        {
+          "check": 115,
+          "data": 252,
+          "sector": "Z"
+        },
+        {
+          "check": 116,
+          "data": 224,
+          "sector": "Z"
+        },
+        {
+          "check": 117,
+          "data": 105,
+          "sector": "Z"
+        },
+        {
+          "check": 118,
+          "data": 115,
+          "sector": "Z"
+        },
+        {
+          "check": 120,
+          "data": 274,
+          "sector": "Z"
+        },
+        {
+          "check": 121,
+          "data": 97,
+          "sector": "Z"
+        },
+        {
+          "check": 123,
+          "data": 272,
+          "sector": "Z"
+        },
+        {
+          "check": 124,
+          "data": 232,
+          "sector": "Z"
+        },
+        {
+          "check": 125,
+          "data": 122,
+          "sector": "Z"
+        },
+        {
+          "check": 126,
+          "data": 114,
+          "sector": "Z"
+        },
+        {
+          "check": 128,
+          "data": 104,
+          "sector": "Z"
+        },
+        {
+          "check": 129,
+          "data": 117,
+          "sector": "Z"
+        },
+        {
+          "check": 130,
+          "data": 118,
+          "sector": "Z"
+        },
+        {
+          "check": 131,
+          "data": 239,
+          "sector": "Z"
+        },
+        {
+          "check": 132,
+          "data": 120,
+          "sector": "Z"
+        },
+        {
+          "check": 134,
+          "data": 276,
+          "sector": "Z"
+        },
+        {
+          "check": 135,
+          "data": 284,
+          "sector": "Z"
+        },
+        {
+          "check": 136,
+          "data": 244,
+          "sector": "Z"
+        },
+        {
+          "check": 137,
+          "data": 113,
+          "sector": "Z"
+        },
+        {
+          "check": 140,
+          "data": 248,
+          "sector": "Z"
+        },
+        {
+          "check": 142,
+          "data": 279,
+          "sector": "Z"
+        },
+        {
+          "check": 143,
+          "data": 119,
+          "sector": "Z"
+        }
+      ],
+      [
+        {
+          "check": 0,
+          "data": 36,
+          "sector": "X"
+        },
+        {
+          "check": 1,
+          "data": 148,
+          "sector": "X"
+        },
+        {
+          "check": 2,
+          "data": 4,
+          "sector": "X"
+        },
+        {
+          "check": 3,
+          "data": 5,
+          "sector": "X"
+        },
+        {
+          "check": 4,
+          "data": 11,
+          "sector": "X"
+        },
+        {
+          "check": 5,
+          "data": 7,
+          "sector": "X"
+        },
+        {
+          "check": 6,
+          "data": 42,
+          "sector": "X"
+        },
+        {
+          "check": 7,
+          "data": 154,
+          "sector": "X"
+        },
+        {
+          "check": 8,
+          "data": 10,
+          "sector": "X"
+        },
+        {
+          "check": 9,
+          "data": 144,
+          "sector": "X"
+        },
+        {
+          "check": 10,
+          "data": 145,
+          "sector": "X"
+        },
+        {
+          "check": 12,
+          "data": 48,
+          "sector": "X"
+        },
+        {
+          "check": 14,
+          "data": 161,
+          "sector": "X"
+        },
+        {
+          "check": 15,
+          "data": 51,
+          "sector": "X"
+        },
+        {
+          "check": 16,
+          "data": 23,
+          "sector": "X"
+        },
+        {
+          "check": 17,
+          "data": 19,
+          "sector": "X"
+        },
+        {
+          "check": 18,
+          "data": 165,
+          "sector": "X"
+        },
+        {
+          "check": 19,
+          "data": 14,
+          "sector": "X"
+        },
+        {
+          "check": 21,
+          "data": 57,
+          "sector": "X"
+        },
+        {
+          "check": 22,
+          "data": 17,
+          "sector": "X"
+        },
+        {
+          "check": 23,
+          "data": 13,
+          "sector": "X"
+        },
+        {
+          "check": 25,
+          "data": 193,
+          "sector": "X"
+        },
+        {
+          "check": 26,
+          "data": 194,
+          "sector": "X"
+        },
+        {
+          "check": 27,
+          "data": 174,
+          "sector": "X"
+        },
+        {
+          "check": 28,
+          "data": 35,
+          "sector": "X"
+        },
+        {
+          "check": 29,
+          "data": 31,
+          "sector": "X"
+        },
+        {
+          "check": 31,
+          "data": 26,
+          "sector": "X"
+        },
+        {
+          "check": 32,
+          "data": 34,
+          "sector": "X"
+        },
+        {
+          "check": 33,
+          "data": 69,
+          "sector": "X"
+        },
+        {
+          "check": 34,
+          "data": 169,
+          "sector": "X"
+        },
+        {
+          "check": 36,
+          "data": 72,
+          "sector": "X"
+        },
+        {
+          "check": 37,
+          "data": 44,
+          "sector": "X"
+        },
+        {
+          "check": 38,
+          "data": 40,
+          "sector": "X"
+        },
+        {
+          "check": 39,
+          "data": 186,
+          "sector": "X"
+        },
+        {
+          "check": 40,
+          "data": 47,
+          "sector": "X"
+        },
+        {
+          "check": 41,
+          "data": 43,
+          "sector": "X"
+        },
+        {
+          "check": 42,
+          "data": 189,
+          "sector": "X"
+        },
+        {
+          "check": 43,
+          "data": 38,
+          "sector": "X"
+        },
+        {
+          "check": 44,
+          "data": 191,
+          "sector": "X"
+        },
+        {
+          "check": 45,
+          "data": 81,
+          "sector": "X"
+        },
+        {
+          "check": 46,
+          "data": 41,
+          "sector": "X"
+        },
+        {
+          "check": 47,
+          "data": 37,
+          "sector": "X"
+        },
+        {
+          "check": 50,
+          "data": 52,
+          "sector": "X"
+        },
+        {
+          "check": 51,
+          "data": 207,
+          "sector": "X"
+        },
+        {
+          "check": 52,
+          "data": 199,
+          "sector": "X"
+        },
+        {
+          "check": 53,
+          "data": 221,
+          "sector": "X"
+        },
+        {
+          "check": 54,
+          "data": 90,
+          "sector": "X"
+        },
+        {
+          "check": 55,
+          "data": 202,
+          "sector": "X"
+        },
+        {
+          "check": 56,
+          "data": 58,
+          "sector": "X"
+        },
+        {
+          "check": 57,
+          "data": 93,
+          "sector": "X"
+        },
+        {
+          "check": 58,
+          "data": 53,
+          "sector": "X"
+        },
+        {
+          "check": 60,
+          "data": 96,
+          "sector": "X"
+        },
+        {
+          "check": 61,
+          "data": 68,
+          "sector": "X"
+        },
+        {
+          "check": 62,
+          "data": 64,
+          "sector": "X"
+        },
+        {
+          "check": 63,
+          "data": 99,
+          "sector": "X"
+        },
+        {
+          "check": 65,
+          "data": 212,
+          "sector": "X"
+        },
+        {
+          "check": 66,
+          "data": 102,
+          "sector": "X"
+        },
+        {
+          "check": 67,
+          "data": 214,
+          "sector": "X"
+        },
+        {
+          "check": 68,
+          "data": 70,
+          "sector": "X"
+        },
+        {
+          "check": 69,
+          "data": 105,
+          "sector": "X"
+        },
+        {
+          "check": 70,
+          "data": 205,
+          "sector": "X"
+        },
+        {
+          "check": 71,
+          "data": 61,
+          "sector": "X"
+        },
+        {
+          "check": 72,
+          "data": 108,
+          "sector": "X"
+        },
+        {
+          "check": 73,
+          "data": 80,
+          "sector": "X"
+        },
+        {
+          "check": 74,
+          "data": 230,
+          "sector": "X"
+        },
+        {
+          "check": 75,
+          "data": 222,
+          "sector": "X"
+        },
+        {
+          "check": 76,
+          "data": 83,
+          "sector": "X"
+        },
+        {
+          "check": 77,
+          "data": 79,
+          "sector": "X"
+        },
+        {
+          "check": 78,
+          "data": 225,
+          "sector": "X"
+        },
+        {
+          "check": 79,
+          "data": 74,
+          "sector": "X"
+        },
+        {
+          "check": 80,
+          "data": 82,
+          "sector": "X"
+        },
+        {
+          "check": 81,
+          "data": 117,
+          "sector": "X"
+        },
+        {
+          "check": 82,
+          "data": 217,
+          "sector": "X"
+        },
+        {
+          "check": 83,
+          "data": 218,
+          "sector": "X"
+        },
+        {
+          "check": 84,
+          "data": 120,
+          "sector": "X"
+        },
+        {
+          "check": 85,
+          "data": 232,
+          "sector": "X"
+        },
+        {
+          "check": 86,
+          "data": 88,
+          "sector": "X"
+        },
+        {
+          "check": 87,
+          "data": 255,
+          "sector": "X"
+        },
+        {
+          "check": 88,
+          "data": 256,
+          "sector": "X"
+        },
+        {
+          "check": 91,
+          "data": 238,
+          "sector": "X"
+        },
+        {
+          "check": 92,
+          "data": 239,
+          "sector": "X"
+        },
+        {
+          "check": 95,
+          "data": 85,
+          "sector": "X"
+        },
+        {
+          "check": 97,
+          "data": 104,
+          "sector": "X"
+        },
+        {
+          "check": 98,
+          "data": 100,
+          "sector": "X"
+        },
+        {
+          "check": 99,
+          "data": 135,
+          "sector": "X"
+        },
+        {
+          "check": 101,
+          "data": 248,
+          "sector": "X"
+        },
+        {
+          "check": 102,
+          "data": 138,
+          "sector": "X"
+        },
+        {
+          "check": 103,
+          "data": 250,
+          "sector": "X"
+        },
+        {
+          "check": 104,
+          "data": 106,
+          "sector": "X"
+        },
+        {
+          "check": 105,
+          "data": 240,
+          "sector": "X"
+        },
+        {
+          "check": 106,
+          "data": 241,
+          "sector": "X"
+        },
+        {
+          "check": 107,
+          "data": 97,
+          "sector": "X"
+        },
+        {
+          "check": 108,
+          "data": 0,
+          "sector": "X"
+        },
+        {
+          "check": 113,
+          "data": 115,
+          "sector": "X"
+        },
+        {
+          "check": 114,
+          "data": 6,
+          "sector": "X"
+        },
+        {
+          "check": 115,
+          "data": 262,
+          "sector": "X"
+        },
+        {
+          "check": 116,
+          "data": 118,
+          "sector": "X"
+        },
+        {
+          "check": 117,
+          "data": 252,
+          "sector": "X"
+        },
+        {
+          "check": 118,
+          "data": 113,
+          "sector": "X"
+        },
+        {
+          "check": 119,
+          "data": 287,
+          "sector": "X"
+        },
+        {
+          "check": 120,
+          "data": 12,
+          "sector": "X"
+        },
+        {
+          "check": 121,
+          "data": 128,
+          "sector": "X"
+        },
+        {
+          "check": 123,
+          "data": 15,
+          "sector": "X"
+        },
+        {
+          "check": 124,
+          "data": 271,
+          "sector": "X"
+        },
+        {
+          "check": 125,
+          "data": 272,
+          "sector": "X"
+        },
+        {
+          "check": 126,
+          "data": 273,
+          "sector": "X"
+        },
+        {
+          "check": 127,
+          "data": 122,
+          "sector": "X"
+        },
+        {
+          "check": 128,
+          "data": 130,
+          "sector": "X"
+        },
+        {
+          "check": 129,
+          "data": 21,
+          "sector": "X"
+        },
+        {
+          "check": 130,
+          "data": 265,
+          "sector": "X"
+        },
+        {
+          "check": 131,
+          "data": 121,
+          "sector": "X"
+        },
+        {
+          "check": 132,
+          "data": 279,
+          "sector": "X"
+        },
+        {
+          "check": 133,
+          "data": 140,
+          "sector": "X"
+        },
+        {
+          "check": 134,
+          "data": 281,
+          "sector": "X"
+        },
+        {
+          "check": 135,
+          "data": 27,
+          "sector": "X"
+        },
+        {
+          "check": 137,
+          "data": 284,
+          "sector": "X"
+        },
+        {
+          "check": 138,
+          "data": 285,
+          "sector": "X"
+        },
+        {
+          "check": 139,
+          "data": 134,
+          "sector": "X"
+        },
+        {
+          "check": 141,
+          "data": 276,
+          "sector": "X"
+        },
+        {
+          "check": 142,
+          "data": 137,
+          "sector": "X"
+        },
+        {
+          "check": 143,
+          "data": 278,
+          "sector": "X"
+        },
+        {
+          "check": 0,
+          "data": 132,
+          "sector": "Z"
+        },
+        {
+          "check": 1,
+          "data": 150,
+          "sector": "Z"
+        },
+        {
+          "check": 2,
+          "data": 254,
+          "sector": "Z"
+        },
+        {
+          "check": 4,
+          "data": 1,
+          "sector": "Z"
+        },
+        {
+          "check": 5,
+          "data": 147,
+          "sector": "Z"
+        },
+        {
+          "check": 6,
+          "data": 126,
+          "sector": "Z"
+        },
+        {
+          "check": 8,
+          "data": 260,
+          "sector": "Z"
+        },
+        {
+          "check": 9,
+          "data": 151,
+          "sector": "Z"
+        },
+        {
+          "check": 10,
+          "data": 142,
+          "sector": "Z"
+        },
+        {
+          "check": 11,
+          "data": 153,
+          "sector": "Z"
+        },
+        {
+          "check": 12,
+          "data": 166,
+          "sector": "Z"
+        },
+        {
+          "check": 13,
+          "data": 133,
+          "sector": "Z"
+        },
+        {
+          "check": 14,
+          "data": 266,
+          "sector": "Z"
+        },
+        {
+          "check": 15,
+          "data": 157,
+          "sector": "Z"
+        },
+        {
+          "check": 16,
+          "data": 136,
+          "sector": "Z"
+        },
+        {
+          "check": 17,
+          "data": 269,
+          "sector": "Z"
+        },
+        {
+          "check": 18,
+          "data": 160,
+          "sector": "Z"
+        },
+        {
+          "check": 19,
+          "data": 156,
+          "sector": "Z"
+        },
+        {
+          "check": 20,
+          "data": 8,
+          "sector": "Z"
+        },
+        {
+          "check": 21,
+          "data": 141,
+          "sector": "Z"
+        },
+        {
+          "check": 22,
+          "data": 159,
+          "sector": "Z"
+        },
+        {
+          "check": 24,
+          "data": 178,
+          "sector": "Z"
+        },
+        {
+          "check": 25,
+          "data": 277,
+          "sector": "Z"
+        },
+        {
+          "check": 26,
+          "data": 2,
+          "sector": "Z"
+        },
+        {
+          "check": 27,
+          "data": 3,
+          "sector": "Z"
+        },
+        {
+          "check": 28,
+          "data": 177,
+          "sector": "Z"
+        },
+        {
+          "check": 30,
+          "data": 172,
+          "sector": "Z"
+        },
+        {
+          "check": 31,
+          "data": 168,
+          "sector": "Z"
+        },
+        {
+          "check": 32,
+          "data": 20,
+          "sector": "Z"
+        },
+        {
+          "check": 33,
+          "data": 9,
+          "sector": "Z"
+        },
+        {
+          "check": 34,
+          "data": 171,
+          "sector": "Z"
+        },
+        {
+          "check": 35,
+          "data": 32,
+          "sector": "Z"
+        },
+        {
+          "check": 36,
+          "data": 190,
+          "sector": "Z"
+        },
+        {
+          "check": 37,
+          "data": 25,
+          "sector": "Z"
+        },
+        {
+          "check": 38,
+          "data": 146,
+          "sector": "Z"
+        },
+        {
+          "check": 39,
+          "data": 181,
+          "sector": "Z"
+        },
+        {
+          "check": 40,
+          "data": 28,
+          "sector": "Z"
+        },
+        {
+          "check": 41,
+          "data": 149,
+          "sector": "Z"
+        },
+        {
+          "check": 42,
+          "data": 30,
+          "sector": "Z"
+        },
+        {
+          "check": 43,
+          "data": 180,
+          "sector": "Z"
+        },
+        {
+          "check": 44,
+          "data": 152,
+          "sector": "Z"
+        },
+        {
+          "check": 45,
+          "data": 33,
+          "sector": "Z"
+        },
+        {
+          "check": 46,
+          "data": 183,
+          "sector": "Z"
+        },
+        {
+          "check": 47,
+          "data": 155,
+          "sector": "Z"
+        },
+        {
+          "check": 48,
+          "data": 24,
+          "sector": "Z"
+        },
+        {
+          "check": 49,
+          "data": 198,
+          "sector": "Z"
+        },
+        {
+          "check": 50,
+          "data": 158,
+          "sector": "Z"
+        },
+        {
+          "check": 52,
+          "data": 201,
+          "sector": "Z"
+        },
+        {
+          "check": 53,
+          "data": 29,
+          "sector": "Z"
+        },
+        {
+          "check": 54,
+          "data": 196,
+          "sector": "Z"
+        },
+        {
+          "check": 55,
+          "data": 192,
+          "sector": "Z"
+        },
+        {
+          "check": 56,
+          "data": 164,
+          "sector": "Z"
+        },
+        {
+          "check": 57,
+          "data": 45,
+          "sector": "Z"
+        },
+        {
+          "check": 58,
+          "data": 55,
+          "sector": "Z"
+        },
+        {
+          "check": 59,
+          "data": 167,
+          "sector": "Z"
+        },
+        {
+          "check": 60,
+          "data": 209,
+          "sector": "Z"
+        },
+        {
+          "check": 61,
+          "data": 210,
+          "sector": "Z"
+        },
+        {
+          "check": 62,
+          "data": 50,
+          "sector": "Z"
+        },
+        {
+          "check": 63,
+          "data": 39,
+          "sector": "Z"
+        },
+        {
+          "check": 64,
+          "data": 213,
+          "sector": "Z"
+        },
+        {
+          "check": 66,
+          "data": 54,
+          "sector": "Z"
+        },
+        {
+          "check": 67,
+          "data": 204,
+          "sector": "Z"
+        },
+        {
+          "check": 68,
+          "data": 176,
+          "sector": "Z"
+        },
+        {
+          "check": 69,
+          "data": 211,
+          "sector": "Z"
+        },
+        {
+          "check": 70,
+          "data": 46,
+          "sector": "Z"
+        },
+        {
+          "check": 71,
+          "data": 179,
+          "sector": "Z"
+        },
+        {
+          "check": 72,
+          "data": 60,
+          "sector": "Z"
+        },
+        {
+          "check": 73,
+          "data": 49,
+          "sector": "Z"
+        },
+        {
+          "check": 74,
+          "data": 62,
+          "sector": "Z"
+        },
+        {
+          "check": 75,
+          "data": 224,
+          "sector": "Z"
+        },
+        {
+          "check": 76,
+          "data": 184,
+          "sector": "Z"
+        },
+        {
+          "check": 77,
+          "data": 185,
+          "sector": "Z"
+        },
+        {
+          "check": 78,
+          "data": 220,
+          "sector": "Z"
+        },
+        {
+          "check": 79,
+          "data": 76,
+          "sector": "Z"
+        },
+        {
+          "check": 80,
+          "data": 56,
+          "sector": "Z"
+        },
+        {
+          "check": 82,
+          "data": 219,
+          "sector": "Z"
+        },
+        {
+          "check": 83,
+          "data": 71,
+          "sector": "Z"
+        },
+        {
+          "check": 85,
+          "data": 73,
+          "sector": "Z"
+        },
+        {
+          "check": 86,
+          "data": 95,
+          "sector": "Z"
+        },
+        {
+          "check": 87,
+          "data": 63,
+          "sector": "Z"
+        },
+        {
+          "check": 88,
+          "data": 237,
+          "sector": "Z"
+        },
+        {
+          "check": 89,
+          "data": 77,
+          "sector": "Z"
+        },
+        {
+          "check": 90,
+          "data": 78,
+          "sector": "Z"
+        },
+        {
+          "check": 91,
+          "data": 228,
+          "sector": "Z"
+        },
+        {
+          "check": 92,
+          "data": 234,
+          "sector": "Z"
+        },
+        {
+          "check": 93,
+          "data": 235,
+          "sector": "Z"
+        },
+        {
+          "check": 94,
+          "data": 231,
+          "sector": "Z"
+        },
+        {
+          "check": 95,
+          "data": 203,
+          "sector": "Z"
+        },
+        {
+          "check": 97,
+          "data": 246,
+          "sector": "Z"
+        },
+        {
+          "check": 98,
+          "data": 206,
+          "sector": "Z"
+        },
+        {
+          "check": 99,
+          "data": 75,
+          "sector": "Z"
+        },
+        {
+          "check": 100,
+          "data": 249,
+          "sector": "Z"
+        },
+        {
+          "check": 101,
+          "data": 89,
+          "sector": "Z"
+        },
+        {
+          "check": 102,
+          "data": 251,
+          "sector": "Z"
+        },
+        {
+          "check": 103,
+          "data": 91,
+          "sector": "Z"
+        },
+        {
+          "check": 105,
+          "data": 247,
+          "sector": "Z"
+        },
+        {
+          "check": 106,
+          "data": 243,
+          "sector": "Z"
+        },
+        {
+          "check": 107,
+          "data": 215,
+          "sector": "Z"
+        },
+        {
+          "check": 108,
+          "data": 84,
+          "sector": "Z"
+        },
+        {
+          "check": 109,
+          "data": 258,
+          "sector": "Z"
+        },
+        {
+          "check": 110,
+          "data": 98,
+          "sector": "Z"
+        },
+        {
+          "check": 111,
+          "data": 253,
+          "sector": "Z"
+        },
+        {
+          "check": 112,
+          "data": 261,
+          "sector": "Z"
+        },
+        {
+          "check": 113,
+          "data": 101,
+          "sector": "Z"
+        },
+        {
+          "check": 114,
+          "data": 263,
+          "sector": "Z"
+        },
+        {
+          "check": 115,
+          "data": 103,
+          "sector": "Z"
+        },
+        {
+          "check": 116,
+          "data": 92,
+          "sector": "Z"
+        },
+        {
+          "check": 117,
+          "data": 259,
+          "sector": "Z"
+        },
+        {
+          "check": 118,
+          "data": 226,
+          "sector": "Z"
+        },
+        {
+          "check": 119,
+          "data": 227,
+          "sector": "Z"
+        },
+        {
+          "check": 120,
+          "data": 129,
+          "sector": "Z"
+        },
+        {
+          "check": 121,
+          "data": 270,
+          "sector": "Z"
+        },
+        {
+          "check": 122,
+          "data": 264,
+          "sector": "Z"
+        },
+        {
+          "check": 123,
+          "data": 111,
+          "sector": "Z"
+        },
+        {
+          "check": 125,
+          "data": 233,
+          "sector": "Z"
+        },
+        {
+          "check": 126,
+          "data": 268,
+          "sector": "Z"
+        },
+        {
+          "check": 127,
+          "data": 124,
+          "sector": "Z"
+        },
+        {
+          "check": 128,
+          "data": 236,
+          "sector": "Z"
+        },
+        {
+          "check": 130,
+          "data": 267,
+          "sector": "Z"
+        },
+        {
+          "check": 131,
+          "data": 107,
+          "sector": "Z"
+        },
+        {
+          "check": 132,
+          "data": 286,
+          "sector": "Z"
+        },
+        {
+          "check": 133,
+          "data": 282,
+          "sector": "Z"
+        },
+        {
+          "check": 134,
+          "data": 242,
+          "sector": "Z"
+        },
+        {
+          "check": 135,
+          "data": 123,
+          "sector": "Z"
+        },
+        {
+          "check": 136,
+          "data": 112,
+          "sector": "Z"
+        },
+        {
+          "check": 137,
+          "data": 245,
+          "sector": "Z"
+        },
+        {
+          "check": 138,
+          "data": 280,
+          "sector": "Z"
+        },
+        {
+          "check": 139,
+          "data": 127,
+          "sector": "Z"
+        },
+        {
+          "check": 140,
+          "data": 116,
+          "sector": "Z"
+        },
+        {
+          "check": 141,
+          "data": 283,
+          "sector": "Z"
+        },
+        {
+          "check": 143,
+          "data": 131,
+          "sector": "Z"
+        }
+      ]
+    ],
+    "metadata": {
+      "constraint_source": "arXiv:2603.21499 (ASC) constraints 1-3",
+      "seed": 20260805,
+      "solver": "ortools-cpsat",
+      "status": "OPTIMAL",
+      "tmax": 7,
+      "workers": 80
+    },
+    "name": "smt_global_interleaved"
+  }
+}

@@ -1,0 +1,13 @@
+# Code-capacity and circuit-level simulations (logical_error_benchmark/, circuit_level_benchmark/).
+# Use a separate environment from the search: the circuit-level protocols of the paper pin
+# ldpc 2.3.7, stim 1.15.0 and sinter 1.15.0 (circuit_level_benchmark/protocols/*.json,
+# checked at start-up), while the search uses ldpc 2.4.1.
+ldpc==2.3.7
+stim==1.15.0
+sinter==1.15.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.6
+# Schedule solving (circuit_level_benchmark/smt_schedule.py): OR-Tools 9.11.4210 or 9.12.4544.
+ortools==9.11.4210
+pytest>=8

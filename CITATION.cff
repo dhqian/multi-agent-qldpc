@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the data repository."
+title: "Multi-agent discovery of finite-length quantum LDPC codes: code"
+authors:
+  - family-names: Qian
+    given-names: Dongheng
+  - family-names: Li
+    given-names: Tianyi
+license: MIT
+preferred-citation:
+  type: article
+  title: "Multi-agent discovery of finite-length quantum LDPC codes"
+  authors:
+    - family-names: Qian
+      given-names: Dongheng
+    - family-names: Li
+      given-names: Tianyi
+  identifiers:
+    - type: other
+      value: "arXiv:2608.08996"
+  year: 2026
+references:
+  - type: dataset
+    title: "Data for Multi-agent discovery of finite-length quantum LDPC codes"
+    authors:
+      - family-names: Qian
+        given-names: Dongheng
+      - family-names: Li
+        given-names: Tianyi
+    doi: 10.5281/zenodo.23284869
+    year: 2026

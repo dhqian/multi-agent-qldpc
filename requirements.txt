@@ -1,0 +1,10 @@
+# Search framework (bp_search, qec_score) at the exact versions of the comparison runs,
+# Python 3.12. run_manifest.check_comparison_dependencies refuses a formal comparison
+# launch when any of these differ.
+#   pip install -r requirements.txt -r requirements-extra.txt
+numpy==2.4.6
+scipy==1.18.0
+igraph==1.0.0
+ldpc==2.4.1
+codedistance==0.0.8
+claude-agent-sdk==0.2.160

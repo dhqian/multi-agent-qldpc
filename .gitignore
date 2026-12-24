@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+runs/
+refs/*.pdf
+refs/extracted_text/
+dist_tool/results/
+dist_tool/results_units/
+dist_tool/qdist_results/
+dist_tool/temp/
+logical_error_benchmark/results/
+circuit_level_benchmark/results/

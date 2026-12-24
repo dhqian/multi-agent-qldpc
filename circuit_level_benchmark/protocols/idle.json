@@ -1,0 +1,69 @@
+{
+  "protocol_id": "circuit-idle",
+  "description": "Idle-noise check of Supplementary Table S4: identical to protocols/main.json except that every qubit not acted on by a CNOT in a layer also receives DEPOLARIZE1(0.1p) after that layer; p = 0.004 and 0.005.",
+  "rounds": "distance",
+  "expected_code_distances": {
+    "node-538291e3fec9_t7": 18,
+    "node-def082ab1f55_t6": 18,
+    "node-d75cf070e752_t1": 16,
+    "gt_340": 18,
+    "bb_288": 18
+  },
+  "required_package_versions": {
+    "ldpc": "2.3.7",
+    "stim": "1.15.0",
+    "sinter": "1.15.0"
+  },
+  "p_values": [
+    0.004,
+    0.005
+  ],
+  "schedules": [
+    "smt_global"
+  ],
+  "noise_model": "huang_uniform_circuit_depolarizing_idle_0.1p",
+  "idle_noise_factor": 0.1,
+  "smt_schedule": {
+    "require_cached": true,
+    "seed": 20260805,
+    "workers": 16,
+    "max_seconds_per_step": 1800.0
+  },
+  "decoder": {
+    "detectors": "memory_basis",
+    "primary": "bp_lsd",
+    "cross_check_enabled": false,
+    "max_iter": 100,
+    "bp_method": "ms",
+    "ms_scaling_factor": 0.625,
+    "schedule": "parallel",
+    "omp_thread_count": 1,
+    "lsd_order": 0
+  },
+  "monte_carlo": {
+    "backend": "persistent_cpu",
+    "num_workers": 94,
+    "max_shots": 500000,
+    "max_errors": 500,
+    "max_batch_size": 512,
+    "start_batch_size": 4,
+    "seed": 20260805,
+    "start_method": "spawn",
+    "validate_corrections": true,
+    "confidence_level": 0.95
+  },
+  "distance_screen": {
+    "p": 0.001,
+    "rounds": 2,
+    "max_exact_weight": 2,
+    "random_weight3_trials": 1000000,
+    "graphlike": true
+  },
+  "schedule_search": {
+    "seed": 20260805,
+    "candidates": 10000
+  },
+  "code_capacity": {
+    "enabled": false
+  }
+}

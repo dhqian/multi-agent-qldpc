@@ -1,0 +1,11 @@
+# Search environment (Python 3.12):
+#   conda env create -f environment.yml && conda activate qldpc-search
+name: qldpc-search
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt
+      - -r requirements-extra.txt
